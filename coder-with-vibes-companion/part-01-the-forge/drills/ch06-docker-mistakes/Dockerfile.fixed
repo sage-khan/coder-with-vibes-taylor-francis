@@ -1,0 +1,44 @@
+# Chapter 6 DRILL, "second stretch": the same app, every issue fixed.
+#
+# Compare this against Dockerfile.bad line by line; see README.md for
+# the commands that prove each fix actually changed something observable
+# (image size, docker history, docker inspect), not just that the file
+# reads differently.
+
+# Fix 1: a specific, pinned version, not "latest". A rebuild next year
+# gets exactly this Python version, not whatever "latest" has drifted to.
+FROM python:3.12.7-slim AS builder
+
+WORKDIR /app
+COPY app/requirements.txt .
+# Fix 3 (build side): dependencies installed in a throwaway build stage,
+# so pip's cache and any build-only tooling never reach the final image.
+RUN pip install --no-cache-dir --user -r requirements.txt
+
+FROM python:3.12.7-slim
+
+WORKDIR /app
+
+# Fix 4: a dedicated, unprivileged user, created explicitly, used before
+# the process actually starts.
+RUN useradd -m appuser
+
+# Fix 3 (final side): only the installed packages are copied in, not the
+# build stage's pip cache or any compiler toolchain.
+COPY --from=builder /root/.local /home/appuser/.local
+COPY app/ .
+
+# Fix 2: no secret of any kind baked into any layer. A real deployment
+# would pass this at runtime, `docker run -e API_KEY=... `, or via a
+# mounted secret, never as a build ARG.
+
+RUN chown -R appuser:appuser /app
+USER appuser
+ENV PATH=/home/appuser/.local/bin:$PATH
+
+# Fix 5: a real HEALTHCHECK, hitting the /health route the app already
+# exposes for exactly this purpose.
+HEALTHCHECK --interval=30s --timeout=3s --start-period=5s \
+    CMD python -c "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')" || exit 1
+
+CMD ["python", "app.py"]

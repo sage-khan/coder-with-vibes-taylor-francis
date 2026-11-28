@@ -1,0 +1,34 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="The Build Order" id="build-order-1">
+    <mxGraphModel dx="800" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="945" pageHeight="1215" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="s1" value="1. Situation and Mission&#10;What problem, for whom, why now.&#10;A concrete definition of &quot;done.&quot;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=18;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="202" y="108" width="540" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="s2" value="2. Execution&#10;Stack, monolith-vs-microservices, data model,&#10;what runs parallel vs serial." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=18;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="202" y="284" width="540" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" value="3. Administration and Logistics&#10;Open source or closed, repo setup,&#10;permissions, where this deploys." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="202" y="459" width="540" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="s4" value="4. Command and Signal&#10;Who owns which decisions, how progress&#10;is communicated, how health is reported." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=18;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="202" y="634" width="540" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" style="html=1;strokeWidth=2;" edge="1" parent="1" source="s1" target="s2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" style="html=1;strokeWidth=2;" edge="1" parent="1" source="s2" target="s3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e34" style="html=1;strokeWidth=2;" edge="1" parent="1" source="s3" target="s4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arch" value="Architecture stays the human's call&#10;at every step. AI can be the carpenter,&#10;but you have to remain the architect." style="text;html=1;align=center;verticalAlign=middle;fontSize=16;fontStyle=2;fontColor=#666666" vertex="1" parent="1">
+          <mxGeometry x="202" y="783" width="540" height="81" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

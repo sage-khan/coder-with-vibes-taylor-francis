@@ -1,0 +1,29 @@
+# Chapter 7 DRILL: a real systemd unit for watcher.sh.
+#
+# Install with:
+#   sudo cp watcher.service /etc/systemd/system/watcher.service
+#   (edit ExecStart below to the real absolute path to watcher.sh first)
+#   sudo systemctl daemon-reload
+#   sudo systemctl enable --now watcher.service
+#
+# Then, per the chapter's own Verification step: find its PID with
+# `systemctl status watcher`, kill it directly with `kill -9 <pid>`, and
+# confirm systemd restarts it on its own within a few seconds, the way a
+# real service is supposed to behave, not something a cron job would
+# ever do for you.
+
+[Unit]
+Description=Chapter 7 DRILL heartbeat watcher
+After=network.target
+
+[Service]
+ExecStart=/path/to/ch07-cron-and-systemd/watcher.sh
+Restart=on-failure
+RestartSec=2
+# Deliberately not running as root; create a dedicated user first the
+# same way Chapter 6 does for its Docker examples, rather than default
+# to root here just because this file happens to live outside a container.
+User=nobody
+
+[Install]
+WantedBy=multi-user.target

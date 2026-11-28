@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>{% block title %}Research Digest{% endblock %}</title>
+    <script src="https://unpkg.com/htmx.org@1.9.12"></script>
+    <style>
+        body { font-family: sans-serif; max-width: 640px; margin: 2rem auto; padding: 0 1rem; }
+        table { width: 100%; border-collapse: collapse; }
+        th, td { text-align: left; padding: 0.4rem 0.2rem; border-bottom: 1px solid #ddd; }
+        .error { color: #b00020; }
+        .item { margin-bottom: 1rem; }
+        .item-title { font-weight: bold; }
+        .item-meta { color: #666; font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+    <p><a href="{% url 'feed_list' %}">Feeds</a></p>
+    {% block content %}{% endblock %}
+</body>
+</html>

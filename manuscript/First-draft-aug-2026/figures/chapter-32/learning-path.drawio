@@ -1,0 +1,72 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="A Free Path Through the Whole Stack" id="learning-path-1">
+    <mxGraphModel dx="900" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1350" pageHeight="1080" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n1" value="1. Linux&#10;Operating the machine&#10;Linux Journey + OverTheWire Bandit" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="81" y="122" width="513" height="135" as="geometry" />
+        </mxCell>
+        <mxCell id="n2" value="2. Programming Languages &amp; Data Structures&#10;Thinking in code&#10;MIT OCW 6.006 + Teach Yourself CS" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="81" y="310" width="513" height="135" as="geometry" />
+        </mxCell>
+        <mxCell id="n3" value="3. Databases&#10;Storing what matters&#10;CMU 15-445, Andy Pavlo (free on YouTube)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=16;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="81" y="500" width="513" height="135" as="geometry" />
+        </mxCell>
+        <mxCell id="n4" value="4. Networking Fundamentals&#10;Moving data safely&#10;Professor Messer's free Network+ course" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=16;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="81" y="688" width="513" height="135" as="geometry" />
+        </mxCell>
+        <mxCell id="n5" value="5. Security Fundamentals&#10;Not getting owned&#10;PortSwigger Web Security Academy" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=16;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="81" y="878" width="513" height="135" as="geometry" />
+        </mxCell>
+        <mxCell id="n6" value="6. Docker, Kubernetes &amp; Cloud&#10;Shipping it for real&#10;Docker docs, Kubernetes the Hard Way,&#10;the Cloud Resume Challenge" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=16;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="756" y="122" width="513" height="148" as="geometry" />
+        </mxCell>
+        <mxCell id="n7" value="7. Data Engineering&#10;Data at scale&#10;DataTalksClub's Data Engineering Zoomcamp" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=16;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="756" y="310" width="513" height="135" as="geometry" />
+        </mxCell>
+        <mxCell id="n8" value="8. Traditional ML&#10;Learning from data, the old way&#10;Andrew Ng's Machine Learning Specialization" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=16;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="756" y="500" width="513" height="135" as="geometry" />
+        </mxCell>
+        <mxCell id="n9" value="9. LLMs&#10;Learning from data, the new way&#10;Karpathy's Neural Networks: Zero to Hero" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=16;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="756" y="688" width="513" height="135" as="geometry" />
+        </mxCell>
+        <mxCell id="n10" value="10. Ontology &amp; Knowledge Graphs&#10;Giving data meaning&#10;Stanford CS520 Knowledge Graphs seminar" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=16;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="756" y="878" width="513" height="135" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" style="html=1;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;" edge="1" parent="1" source="n1" target="n2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" style="html=1;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;" edge="1" parent="1" source="n2" target="n3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e34" style="html=1;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;" edge="1" parent="1" source="n3" target="n4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e45" style="html=1;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;" edge="1" parent="1" source="n4" target="n5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e56" style="html=1;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="n5" target="n6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="662" y="945" />
+              <mxPoint x="662" y="196" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e67" style="html=1;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;" edge="1" parent="1" source="n6" target="n7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e78" style="html=1;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;" edge="1" parent="1" source="n7" target="n8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e89" style="html=1;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;" edge="1" parent="1" source="n8" target="n9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e910" style="html=1;strokeWidth=2;edgeStyle=orthogonalEdgeStyle;rounded=0;" edge="1" parent="1" source="n9" target="n10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

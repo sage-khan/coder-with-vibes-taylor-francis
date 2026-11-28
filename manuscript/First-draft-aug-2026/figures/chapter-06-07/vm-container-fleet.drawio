@@ -1,0 +1,92 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="VM vs Container vs Fleet" id="vcf1">
+    <mxGraphModel dx="1200" dy="800" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1580" pageHeight="640" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p1" value="ONE VIRTUAL MACHINE" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=20;fontStyle=1;verticalAlign=top;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="40" y="70" width="460" height="530" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-desc" value="Heaviest isolation: a whole separate kernel per app. Boots in minutes, reserves its full slice of RAM/disk whether the app is busy or idle." style="text;html=1;fontSize=16;align=center;verticalAlign=top;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="60" y="130" width="420" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-app" value="App" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="60" y="290" width="420" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-vm" value="Full guest OS (own kernel)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="60" y="360" width="420" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-hyp" value="Hypervisor (KVM)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="60" y="430" width="420" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-hw" value="Physical hardware" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="60" y="500" width="420" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p2" value="ONE CONTAINER" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=20;fontStyle=1;verticalAlign=top;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="560" y="70" width="460" height="530" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-desc" value="Lighter isolation: the app is walled off with namespaces and cgroups but shares the host's kernel. Starts in seconds, packs many apps per host." style="text;html=1;fontSize=16;align=center;verticalAlign=top;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="580" y="130" width="420" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-app" value="App (namespaces + cgroups)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="580" y="290" width="420" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-engine" value="Container engine (Docker)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="580" y="360" width="420" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-hostos" value="Host OS (shared kernel)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="580" y="430" width="420" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-hw" value="Physical hardware" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="580" y="500" width="420" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p3" value="ORCHESTRATED FLEET" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=20;fontStyle=1;verticalAlign=top;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="70" width="460" height="530" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-desc" value="Same containers, now reconciled continuously across many machines: restarted on failure, rescheduled onto healthy nodes, scaled with demand." style="text;html=1;fontSize=16;align=center;verticalAlign=top;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="130" width="420" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-cp" value="Control plane (Kubernetes)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="290" width="420" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-n1" value="Node A: App, App" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="360" width="130" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-n2" value="Node B: App, App" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1245" y="360" width="130" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-n3" value="Node C: App, App" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1390" y="360" width="130" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-hw" value="Fleet of physical/cloud hosts" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="500" width="420" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e1" style="html=1;strokeWidth=1.5;endArrow=block;" edge="1" parent="1" source="p3-cp" target="p3-n1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" style="html=1;strokeWidth=1.5;endArrow=block;" edge="1" parent="1" source="p3-cp" target="p3-n2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" style="html=1;strokeWidth=1.5;endArrow=block;" edge="1" parent="1" source="p3-cp" target="p3-n3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="arrowA" value="lighter" style="html=1;strokeWidth=2;endArrow=block;fontSize=16;" edge="1" parent="1" source="p1" target="p2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="500" y="400" as="sourcePoint" />
+            <mxPoint x="560" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrowB" value="scaled out" style="html=1;strokeWidth=2;endArrow=block;fontSize=16;" edge="1" parent="1" source="p2" target="p3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1020" y="400" as="sourcePoint" />
+            <mxPoint x="1080" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

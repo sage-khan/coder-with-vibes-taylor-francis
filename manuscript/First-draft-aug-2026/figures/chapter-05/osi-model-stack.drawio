@@ -1,0 +1,45 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="The OSI Model" id="osi-model-1">
+    <mxGraphModel dx="800" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="740" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="l7" value="7. Application, what your program is saying&#10;HTTP, DNS, SSH" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="150" y="70" width="540" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="l6" value="6. Presentation, formats, encrypts, compresses&#10;TLS, character encoding" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="150" y="155" width="540" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="l5" value="5. Session, opens, manages, closes a conversation&#10;Session handling inside TLS and SSH" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="150" y="240" width="540" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="l4" value="4. Transport, process to process, reliable or not&#10;TCP, UDP, port numbers live here" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=16;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="150" y="325" width="540" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="l3" value="3. Network, routes a packet between networks&#10;IP (v4 and v6)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=16;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="150" y="410" width="540" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="l2" value="2. Data Link, moves one frame across one physical link&#10;Ethernet, Wi-Fi (802.11), MAC address" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=16;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="150" y="495" width="540" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="l1" value="1. Physical, the actual signal on the wire or in the air&#10;Cat6 cable, fiber, radio" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=16;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="150" y="580" width="540" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="sendlabel" value="Sender:&#10;data moves&#10;down the stack" style="text;html=1;align=center;verticalAlign=middle;fontSize=16;fontStyle=2;fontColor=#666666" vertex="1" parent="1">
+          <mxGeometry x="10" y="280" width="100" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="recvlabel" value="Receiver:&#10;data moves&#10;up the stack" style="text;html=1;align=center;verticalAlign=middle;fontSize=16;fontStyle=2;fontColor=#666666" vertex="1" parent="1">
+          <mxGeometry x="730" y="280" width="100" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="arrowdown" style="html=1;strokeWidth=2;endArrow=block;startArrow=none;strokeColor=#999999;" edge="1" parent="1" source="l7" target="l1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="130" y="105" />
+              <mxPoint x="130" y="650" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,21 @@
+{% extends "feeds/base.html" %}
+
+{% block title %}Feeds - Research Digest{% endblock %}
+
+{% block content %}
+    <h1>Feeds</h1>
+
+    {% include "feeds/partials/feed_list_fragment.html" %}
+
+    <h2>Add a feed</h2>
+    {# hx-post sends this form's fields to /add/ without a full page reload; #}
+    {# the view detects the HX-Request header and returns just the fragment #}
+    {# above, which hx-target/hx-swap drop back into the page in place. #}
+    <form hx-post="{% url 'add_feed' %}"
+          hx-target="#feed-list-wrapper"
+          hx-swap="outerHTML">
+        <label>Name <input type="text" name="name" required></label><br>
+        <label>URL <input type="url" name="url" required></label><br>
+        <button type="submit">Add feed</button>
+    </form>
+{% endblock %}

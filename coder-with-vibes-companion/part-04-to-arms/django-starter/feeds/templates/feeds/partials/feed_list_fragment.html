@@ -1,0 +1,22 @@
+{# This fragment is the whole point of the HTMX example: on a successful #}
+{# add-feed POST, the server re-renders just this table and swaps it in, #}
+{# no separate client-side copy of the feed list to keep in sync. #}
+<div id="feed-list-wrapper">
+    {% if error %}<p class="error">{{ error }}</p>{% endif %}
+    <table id="feed-list">
+        <thead>
+            <tr><th>Name</th><th>URL</th><th></th></tr>
+        </thead>
+        <tbody>
+            {% for feed in feeds %}
+            <tr>
+                <td>{{ feed.name }}</td>
+                <td>{{ feed.url }}</td>
+                <td><a href="{% url 'feed_items' feed.id %}">items</a></td>
+            </tr>
+            {% empty %}
+            <tr><td colspan="3">No feeds registered yet.</td></tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>

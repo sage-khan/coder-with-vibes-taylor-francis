@@ -1,0 +1,74 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Directory Patterns" id="dp1">
+    <mxGraphModel dx="1200" dy="800" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2175" pageHeight="1044" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <!-- Left: universal layout -->
+        <mxCell id="root" value="project-root/" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=19;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="58" y="102" width="290" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="readme" value="README.md (exactly one, root only)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="87" y="174" width="522" height="51" as="geometry" />
+        </mxCell>
+        <mxCell id="src" value="src/  (application code)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="87" y="239" width="522" height="51" as="geometry" />
+        </mxCell>
+        <mxCell id="tests" value="tests/  (mirrors src/, 1:1)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="87" y="304" width="522" height="51" as="geometry" />
+        </mxCell>
+        <mxCell id="docs" value="docs/" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="87" y="370" width="522" height="51" as="geometry" />
+        </mxCell>
+        <mxCell id="config" value="config/  (per-environment settings)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="87" y="435" width="522" height="51" as="geometry" />
+        </mxCell>
+        <mxCell id="scripts" value="scripts/  (one-off, operational)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="87" y="500" width="522" height="51" as="geometry" />
+        </mxCell>
+        <mxCell id="assets" value="assets/  (static files)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="87" y="566" width="522" height="51" as="geometry" />
+        </mxCell>
+        <mxCell id="build" value="build/  (generated, never hand-edited)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="87" y="631" width="522" height="51" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e1" style="html=1;strokeWidth=1.5;endArrow=none;" edge="1" parent="1" source="root" target="readme">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Right: three ways src/ organizes -->
+        <mxCell id="p1title" value="1. FEATURE-BASED (Node / JS)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=19;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="696" y="102" width="522" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="p1desc" value="src/checkout/, src/profile/, src/search/: each folder holds everything one feature needs: its components, its logic, its tests. Grows by adding folders, not by widening existing ones." style="text;html=1;fontSize=16;align=left;verticalAlign=top;whiteSpace=wrap;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="696" y="167" width="522" height="102" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p2title" value="2. LAYERED / CLEAN ARCHITECTURE (agent projects)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=19;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="696" y="290" width="522" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="p2a" value="domain/: agent logic, no framework code" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="696" y="355" width="522" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="p2b" value="application/: coordinates domain into workflows" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="696" y="409" width="522" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="p2c" value="infrastructure/: model providers, DBs, tools" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="696" y="463" width="522" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="p2note" value="Any one layer swaps out without the others noticing." style="text;html=1;fontSize=16;fontStyle=2;align=left;verticalAlign=top;whiteSpace=wrap;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="696" y="513" width="522" height="44" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p3title" value="3. PACKAGE-MIRRORED (Python package)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=19;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="696" y="580" width="522" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="p3desc" value="src/mypackage/ mirrored one-to-one by tests/mypackage/. Dependencies tracked in pyproject.toml, not scattered across files." style="text;html=1;fontSize=16;align=left;verticalAlign=top;whiteSpace=wrap;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="696" y="645" width="522" height="94" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

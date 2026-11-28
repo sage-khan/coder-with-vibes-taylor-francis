@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<!--
+Development:
+JULIO FOULQUIE, @j3j5@hachyderm.io, ✈Montevideo, UY
+MARC TORAL, ✈Amsterdam, NL
+JULIAN SZNAIDER, ✈Buenos Aires, AR
+——————————
+Concept and Design by:
+ALEXANDER GRIFFIOEN, @oscaralexander, ✈Amsterdam, NL
+SÄINA SEEDORF, ✈Amsterdam, NL
+——————————
+Alumni:
+JACK DUNN, ✈Amsterdam, NL
+JULIAN AIJAL, @Jaijal, ✈Amsterdam, NL
+SAM BLOK, ✈Amsterdam, NL
+LAURA GENNO, ✈Amsterdam, NL
+IRENE DE NICOLO, ✈Amsterdam, NL
+DANIEL TARA, ✈Amsterdam, NL
+EVGENY ASTAPOV, ✈Rotterdam, NL
+RONAN O'LEARY, @ro_oleary, ✈Amsterdam, NL
+PABLO ROMÁN, ✈Amsterdam, NL
+JAMES SCOTT, ✈Amsterdam, NL
+JELLE VAN WIJHE, ✈Amsterdam, NL
+MATTHEW ELWORTHY, ✈Amsterdam, NL
+OSCAR VAN ZIJVERDEN, ✈Amsterdam, NL
+STEPHAN LAGERWAARD, ✈Amsterdam, NL
+-->
+
+<html lang="en">
+<head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <meta content="IE=edge,chrome=1" http-equiv="X-UA-Compatible">
+    <meta content="telephone=no" name="format-detection">
+    <meta content="unsafe-url" name="referrer">
+    <meta content="The Next Web" name="apple-mobile-web-app-title">
+
+    <link rel="preload" href="https://static.thenextweb.com/assets/next/css/base.css" as="style">
+    <link rel="preload" as="script" href="https://static.thenextweb.com/assets/next/js/base.js">
+    <link rel="preload" href="https://static.thenextweb.com/assets/next/css/media.css" as="style">
+    <link rel="preload" href="https://static.thenextweb.com/assets/next/fonts/graphik-wide-black.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+
+    <link rel='preload' as="image" href="https://media.thenextweb.com/2026/04/microsoft-voluntary-retirement-us-workers-ai.avif">
+
+    
+    
+    <title>Nadella says you pay for AI twice, and Microsoft helped build the trap</title>
+
+    <!-- OpenGraph -->
+<meta name="author" content="Ana Maria Constantin">
+<meta name="original-source" content="https://thenextweb.com/news/nadella-reverse-information-paradox-ai-ip"/>
+<meta content="TNW | Artificial-intelligence" property="og:site_name"/>
+<meta content="Nadella’s Reverse Information Paradox: AI’s hidden cost" property="og:title"/>
+<meta name="description" content="Satya Nadella says firms using AI pay twice: in cash and in secret know-how. He calls it the Reverse Information Paradox, and Microsoft helped build it." property="description"/>
+<meta content="Satya Nadella says firms using AI pay twice: in cash and in secret know-how. He calls it the Reverse Information Paradox, and Microsoft helped build it." property="og:description"/>
+<meta content="https://thenextweb.com/news/nadella-reverse-information-paradox-ai-ip" property="og:url"/>
+<meta content="https://media.thenextweb.com/2026/04/microsoft-voluntary-retirement-us-workers-ai.jpg" property="og:image"/>
+<meta content="868" property="og:image:width"/>
+<meta content="488" property="og:image:height"/>
+<meta content="article" property="og:type"/>
+<meta property="og:locale" content="en_US">
+<meta property="og:updated_time" content="2026-07-13T19:02:23+00:00"/>
+<meta property="article:published_time" content="2026-07-13T19:02:23+00:00"/>
+<meta property="article:modified_time" content="2026-07-13T19:02:23+00:00"/>
+<meta property="article:section" content="Artificial Intelligence">
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:site" content="@thenextweb"/>
+<meta name="twitter:creator" content="@thenextweb"/>
+<meta name="twitter:title" content="Nadella’s Reverse Information Paradox: AI’s hidden cost"/>
+<meta name="twitter:image" content="https://media.thenextweb.com/2026/04/microsoft-voluntary-retirement-us-workers-ai.jpg"/>
+<meta name="twitter:description" content="Satya Nadella says firms using AI pay twice: in cash and in secret know-how. He calls it the Reverse Information Paradox, and Microsoft helped build it."/>
+<!-- General Meta -->
+<meta name="robots" content="max-image-preview:large">
+<meta content="Nadella’s Reverse Information Paradox: AI’s hidden cost" property="title"/>
+<meta content="Satya Nadella says firms using AI pay twice: in cash and in secret know-how. He calls it the Reverse Information Paradox, and Microsoft helped build it." property="description"/>
+<meta content="https://thenextweb.com/news/nadella-reverse-information-paradox-ai-ip" property="url"/>
+
+    <link rel="apple-touch-icon" sizes="57x57"   href="https://static.thenextweb.com/assets/img/favicon/apple-touch-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60"   href="https://static.thenextweb.com/assets/img/favicon/apple-touch-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72"   href="https://static.thenextweb.com/assets/img/favicon/apple-touch-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76"   href="https://static.thenextweb.com/assets/img/favicon/apple-touch-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="https://static.thenextweb.com/assets/img/favicon/apple-touch-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="https://static.thenextweb.com/assets/img/favicon/apple-touch-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="https://static.thenextweb.com/assets/img/favicon/apple-touch-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="https://static.thenextweb.com/assets/img/favicon/apple-touch-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://static.thenextweb.com/assets/img/favicon/apple-touch-icon-180x180.png">
+    <link rel="icon" type="image/png" href="https://static.thenextweb.com/assets/img/favicon/favicon-32x32.png"   sizes="32x32">
+    <link rel="icon" type="image/png" href="https://static.thenextweb.com/assets/img/favicon/favicon-48x48.png"   sizes="48x48">
+    <link rel="icon" type="image/png" href="https://static.thenextweb.com/assets/img/favicon/favicon-194x194.png" sizes="194x194">
+    <link rel="icon" type="image/png" href="https://static.thenextweb.com/assets/img/favicon/favicon-96x96.png"   sizes="96x96">
+    <link rel="icon" type="image/png" href="https://static.thenextweb.com/assets/img/favicon/favicon-192x192.png" sizes="192x192">
+    <link rel="icon" type="image/png" href="https://static.thenextweb.com/assets/img/favicon/favicon-16x16.png"   sizes="16x16">
+    <link rel="shortcut icon" href="https://static.thenextweb.com/assets/img/favicon/favicon-16x16.png">
+    <link rel="icon" href="/favicon.ico">
+
+        
+        
+    <script>
+      window.sentryOnLoad = function () {
+                const integrations = [];
+        
+        if (typeof Sentry.browserTracingIntegration === 'function') {
+          integrations.push(Sentry.browserTracingIntegration());
+        }
+        
+                if (typeof Sentry.feedbackIntegration === 'function') {
+          integrations.push(Sentry.feedbackIntegration({
+            autoInject: false,
+          }));
+        }
+
+        Sentry.init({
+            debug: false,             integrations: integrations,
+            tracesSampleRate: 0.05,
+                        tracePropagationTargets: ["https://thenextweb.com", /^\//],
+        });
+      };
+    </script>
+
+        <script src="https://js-de.sentry-cdn.com/d52df69e456a8115c7e7cc72cb816a63.min.js" crossorigin="anonymous"></script>
+
+        
+    <script src="https://static.thenextweb.com/assets/js/lib/modernizr-custom.js" async></script>
+    <link rel="manifest" href="https://static.thenextweb.com/assets/manifest.json">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/@justinribeiro/lite-youtube@1.3.1/lite-youtube.js"></script>
+
+    <style>body{visibility:hidden;}</style>
+
+        <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-NNKTCH4W');</script>
+
+    <script type="text/javascript">
+        window.dataLayer = window.dataLayer || [];
+    </script>
+
+    <script>
+        !function(t,e){var o,n,p,r;e.__SV||(window.posthog && window.posthog.__loaded)||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init ts ns yi rs os Qr es capture Hi calculateEventProperties hs register register_once register_for_session unregister unregister_for_session fs getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSurveysLoaded onSessionId getSurveys getActiveMatchingSurveys renderSurvey displaySurvey cancelPendingSurvey canRenderSurvey canRenderSurveyAsync identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException startExceptionAutocapture stopExceptionAutocapture loadToolbar get_property getSessionProperty vs us createPersonProfile cs Yr ps opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing get_explicit_consent_status is_capturing clear_opt_in_out_capturing ls debug O ds getPageViewId captureTraceFeedback captureTraceMetric Vr".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+        posthog.init('phc_U6GxCW1e025EJZwgZdk8dI6LjxInuuygM3K2AswPHYW', {
+            api_host: 'https://eu.i.posthog.com',
+            defaults: '2025-11-30',
+            person_profiles: 'identified_only'
+        })
+    </script>
+
+        <link href="https://calendly.com/assets/external/widget.css" rel="stylesheet">
+    <script src="https://calendly.com/assets/external/widget.js" type="text/javascript"></script>
+
+    <link href="https://static.thenextweb.com/assets/next/css/base.css" rel="stylesheet" type="text/css">
+    <link href="https://static.thenextweb.com/assets/next/css/media.css" rel="stylesheet" type="text/css">
+    <noscript>
+        <link href="https://static.thenextweb.com/assets/next/css/media.css" rel="stylesheet" type="text/css">
+    </noscript>
+
+    <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+    <link rel="dns-prefetch" href="//static.thenextweb.com/">
+    <link rel="dns-prefetch" href="//media.thenextweb.com/">
+    <link rel="preconnect" href="//static.thenextweb.com/">
+    <link rel="preconnect" href="//media.thenextweb.com/">
+    <link rel="stylesheet preload" as="style" href="//use.fontawesome.com/releases/v5.6.3/css/all.css" integrity="sha384-UHRtZLI+pbxtHCWp1t77Bi1L4ZtiqrqD80Kn4Z8NTSRyMA2Fd33n5dQ8lWUE00s/" crossorigin="anonymous" async>
+
+    <link rel="canonical" href="https://thenextweb.com/news/nadella-reverse-information-paradox-ai-ip"/>
+
+    
+    
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://thenextweb.com/news/nadella-reverse-information-paradox-ai-ip#webpage","url":"https://thenextweb.com/news/nadella-reverse-information-paradox-ai-ip","name":"Nadella says you pay for AI twice, and Microsoft helped build the trap","description":"Satya Nadella says firms using AI pay twice: in cash and in secret know-how. He calls it the Reverse Information Paradox, and Microsoft helped build it.","isPartOf":{"@id":"https://thenextweb.com/#website"},"primaryImageOfPage":{"@id":"https://media.thenextweb.com/2026/04/microsoft-voluntary-retirement-us-workers-ai.avif#primaryimage"},"breadcrumb":{"@id":"https://thenextweb.com/news/nadella-reverse-information-paradox-ai-ip#breadcrumb"},"datePublished":"2026-07-13T19:02:23+00:00","dateModified":"2026-07-13T19:02:23+00:00","inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https://thenextweb.com/news/nadella-reverse-information-paradox-ai-ip"]}]},{"@type":"NewsArticle","@id":"https://thenextweb.com/news/nadella-reverse-information-paradox-ai-ip#article","url":"https://thenextweb.com/news/nadella-reverse-information-paradox-ai-ip","mainEntityOfPage":{"@id":"https://thenextweb.com/news/nadella-reverse-information-paradox-ai-ip#webpage"},"isPartOf":{"@id":"https://thenextweb.com/news/nadella-reverse-information-paradox-ai-ip#webpage"},"headline":"Nadella says you pay for AI twice, and Microsoft helped build the trap","alternativeHeadline":"Satya Nadella has coined a term for the quiet cost of enterprise AI: the Reverse Information Paradox. Use a model, he argues, and you pay twice, once in cash and once in the proprietary know-how you feed it. The awkward part is that Microsoft helped build the machine he is warning you about.","description":"Satya Nadella says firms using AI pay twice: in cash and in secret know-how. He calls it the Reverse Information Paradox, and Microsoft helped build it.","image":{"@id":"https://media.thenextweb.com/2026/04/microsoft-voluntary-retirement-us-workers-ai.avif#primaryimage"},"author":{"@id":"https://thenextweb.com/#/schema/person/ana-maria-constantin"},"publisher":{"@id":"https://thenextweb.com/#organization"},"datePublished":"2026-07-13T19:02:23+00:00","dateModified":"2026-07-13T19:02:23+00:00","articleSection":["Artificial Intelligence","Microsoft","Business","Data and security","OpenAI"],"about":[{"@type":"Thing","name":"Artificial Intelligence"},{"@type":"Thing","name":"Microsoft"},{"@type":"Thing","name":"Business"},{"@type":"Thing","name":"Data and security"},{"@type":"Thing","name":"OpenAI"}],"keywords":["Microsoft"],"wordCount":589,"timeRequired":"PT3M","articleBody":"Microsoft’s Satya Nadella says every firm using AI is paying for it twice, once in cash, and once in the secrets it hands over to make the thing useful. He calls it the Reverse Information Paradox. He also runs the company that helped build the trap. Satya Nadella has a warning for everyone buying…","inLanguage":"en-US"},{"@type":"ImageObject","@id":"https://media.thenextweb.com/2026/04/microsoft-voluntary-retirement-us-workers-ai.avif#primaryimage","url":"https://media.thenextweb.com/2026/04/microsoft-voluntary-retirement-us-workers-ai.avif","contentUrl":"https://media.thenextweb.com/2026/04/microsoft-voluntary-retirement-us-workers-ai.avif","width":868,"height":488,"caption":"Satya Nadella, CEO, Microsoft","representativeOfPage":true},{"@type":"Person","@id":"https://thenextweb.com/#/schema/person/ana-maria-constantin","name":"Ana Maria Constantin","url":"https://thenextweb.com/author/ana-maria-constantin","description":"With expertise in digital marketing, product management, and branding & identity, Ana Maria Constantin develops strategies that resonate with our target audience in the software/SaaS industry. Collaboration and teamwork are paramount to her, as she loves empowering her colleagues to achieve outstanding results and unlock their full potential.","image":{"@type":"ImageObject","@id":"https://media.thenextweb.com/2026/03/WhatsApp-Image-2026-03-06-at-11.43.21.avif#avatar","url":"https://media.thenextweb.com/2026/03/WhatsApp-Image-2026-03-06-at-11.43.21.avif","contentUrl":"https://media.thenextweb.com/2026/03/WhatsApp-Image-2026-03-06-at-11.43.21.avif"}},{"@type":"BreadcrumbList","@id":"https://thenextweb.com/news/nadella-reverse-information-paradox-ai-ip#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://thenextweb.com/"},{"@type":"ListItem","position":2,"name":"Artificial Intelligence","item":"https://thenextweb.com/artificial-intelligence"},{"@type":"ListItem","position":3,"name":"Nadella says you pay for AI twice, and Microsoft helped build the trap"}]},{"@type":"ItemList","@id":"https://thenextweb.com/news/nadella-reverse-information-paradox-ai-ip#related","name":"Related Articles","numberOfItems":5,"itemListOrder":"https://schema.org/ItemListOrderAscending","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"NewsArticle","@id":"https://thenextweb.com/news/google-gemma-translator-offline-raspberry-pi-antigravity#article","url":"https://thenextweb.com/news/google-gemma-translator-offline-raspberry-pi-antigravity","headline":"Google built an AI translator that runs entirely offline on a Raspberry Pi","image":{"@type":"ImageObject","@id":"https://media.thenextweb.com/2026/08/google-gemma-translator-offline-raspberry-pi-antigravity.avif#primaryimage","url":"https://media.thenextweb.com/2026/08/google-gemma-translator-offline-raspberry-pi-antigravity.avif","contentUrl":"https://media.thenextweb.com/2026/08/google-gemma-translator-offline-raspberry-pi-antigravity.avif","width":868,"height":488},"datePublished":"2026-08-06T20:29:40+00:00","articleSection":"Artificial Intelligence","publisher":{"@id":"https://thenextweb.com/#organization"}}},{"@type":"ListItem","position":2,"item":{"@type":"NewsArticle","@id":"https://thenextweb.com/news/gravity-ai-ads-30-5m-series-a-agent-to-agent#article","url":"https://thenextweb.com/news/gravity-ai-ads-30-5m-series-a-agent-to-agent","headline":"Gravity raised $30.5M to place ads inside AI chatbots. Its next product targets the bots themselves.","image":{"@type":"ImageObject","@id":"https://media.thenextweb.com/2026/08/gravity-ai-ads-30-5m-series-a-agent-to-agent.avif#primaryimage","url":"https://media.thenextweb.com/2026/08/gravity-ai-ads-30-5m-series-a-agent-to-agent.avif","contentUrl":"https://media.thenextweb.com/2026/08/gravity-ai-ads-30-5m-series-a-agent-to-agent.avif","width":868,"height":488},"datePublished":"2026-08-06T19:24:08+00:00","articleSection":"Artificial Intelligence","publisher":{"@id":"https://thenextweb.com/#organization"}}},{"@type":"ListItem","position":3,"item":{"@type":"NewsArticle","@id":"https://thenextweb.com/news/aschenbrenner-autopilot-retail-copy-trading-ai-portfolio#article","url":"https://thenextweb.com/news/aschenbrenner-autopilot-retail-copy-trading-ai-portfolio","headline":"His AI fund lost 67% in a month. Thousands still copy his trades","image":{"@type":"ImageObject","@id":"https://media.thenextweb.com/2026/07/Leopold-Aschenbrenner.avif#primaryimage","url":"https://media.thenextweb.com/2026/07/Leopold-Aschenbrenner.avif","contentUrl":"https://media.thenextweb.com/2026/07/Leopold-Aschenbrenner.avif","width":868,"height":488},"datePublished":"2026-08-06T18:29:43+00:00","articleSection":"Insider","publisher":{"@id":"https://thenextweb.com/#organization"}}},{"@type":"ListItem","position":4,"item":{"@type":"NewsArticle","@id":"https://thenextweb.com/news/chatgpt-free-unlimited-text-chats-gpt-5-6-luna-default#article","url":"https://thenextweb.com/news/chatgpt-free-unlimited-text-chats-gpt-5-6-luna-default","headline":"OpenAI removes the daily limit on free ChatGPT chats and upgrades the default model to GPT-5.6 Luna","image":{"@type":"ImageObject","@id":"https://media.thenextweb.com/2026/08/chatgpt-free-unlimited-text-chats-gpt-5-6-luna-default2.avif#primaryimage","url":"https://media.thenextweb.com/2026/08/chatgpt-free-unlimited-text-chats-gpt-5-6-luna-default2.avif","contentUrl":"https://media.thenextweb.com/2026/08/chatgpt-free-unlimited-text-chats-gpt-5-6-luna-default2.avif","width":868,"height":488},"datePublished":"2026-08-06T18:28:43+00:00","articleSection":"Apps","publisher":{"@id":"https://thenextweb.com/#organization"}}},{"@type":"ListItem","position":5,"item":{"@type":"NewsArticle","@id":"https://thenextweb.com/news/adobe-chatgpt-plugin-70-tools-creative-openai#article","url":"https://thenextweb.com/news/adobe-chatgpt-plugin-70-tools-creative-openai","headline":"Adobe just put more than 70 of its tools inside ChatGPT","image":{"@type":"ImageObject","@id":"https://media.thenextweb.com/2026/06/Adobe-banner.avif#primaryimage","url":"https://media.thenextweb.com/2026/06/Adobe-banner.avif","contentUrl":"https://media.thenextweb.com/2026/06/Adobe-banner.avif","width":868,"height":488},"datePublished":"2026-08-06T18:11:05+00:00","articleSection":"Artificial Intelligence","publisher":{"@id":"https://thenextweb.com/#organization"}}}]},{"@type":"ItemList","@id":"https://thenextweb.com/news/nadella-reverse-information-paradox-ai-ip#popular","name":"Popular articles","numberOfItems":5,"itemListOrder":"https://schema.org/ItemListOrderAscending","itemListElement":[{"@type":"ListItem","position":1,"name":"Google built an AI translator that runs entirely offline on a Raspberry Pi","url":"https://thenextweb.com/news/google-gemma-translator-offline-raspberry-pi-antigravity"},{"@type":"ListItem","position":2,"name":"Gravity raised $30.5M to place ads inside AI chatbots. Its next product targets the bots themselves.","url":"https://thenextweb.com/news/gravity-ai-ads-30-5m-series-a-agent-to-agent"},{"@type":"ListItem","position":3,"name":"His AI fund lost 67% in a month. Thousands still copy his trades","url":"https://thenextweb.com/news/aschenbrenner-autopilot-retail-copy-trading-ai-portfolio"},{"@type":"ListItem","position":4,"name":"OpenAI removes the daily limit on free ChatGPT chats and upgrades the default model to GPT-5.6 Luna","url":"https://thenextweb.com/news/chatgpt-free-unlimited-text-chats-gpt-5-6-luna-default"},{"@type":"ListItem","position":5,"name":"Adobe just put more than 70 of its tools inside ChatGPT","url":"https://thenextweb.com/news/adobe-chatgpt-plugin-70-tools-creative-openai"}]},{"@type":"WebSite","@id":"https://thenextweb.com/#website","url":"https://thenextweb.com/","name":"The Next Web","alternateName":"TNW","publisher":{"@id":"https://thenextweb.com/#organization"},"inLanguage":"en-US"},{"@type":"NewsMediaOrganization","@id":"https://thenextweb.com/#organization","name":"The Next Web","alternateName":"TNW","url":"https://thenextweb.com/","logo":{"@type":"ImageObject","url":"https://static.thenextweb.com/assets/icons/tnw.svg","contentUrl":"https://static.thenextweb.com/assets/icons/tnw.svg","width":160,"height":39},"sameAs":["https://en.wikipedia.org/wiki/The_Next_Web","https://www.facebook.com/thenextweb","https://www.twitter.com/thenextweb","https://instagram.com/thenextweb","https://www.youtube.com/user/thenextweb","https://www.pinterest.com/thenextweb/","https://www.linkedin.com/company/the-next-web","https://flipboard.com/@thenextweb"]},{"@type":"SiteNavigationElement","@id":"https://thenextweb.com/#nav-main","name":"TNW Main Menu","hasPart":[{"@type":"SiteNavigationElement","name":"Latest","url":"https://thenextweb.com/latest"},{"@type":"SiteNavigationElement","name":"Deep tech","url":"https://thenextweb.com/deep-tech","description":"Human-centric AI news and analysis"},{"@type":"SiteNavigationElement","name":"Sustainability","url":"https://thenextweb.com/sustainability","description":"Driving the future of sustainable mobility"},{"@type":"SiteNavigationElement","name":"Ecosystems","url":"https://thenextweb.com/ecosystems"},{"@type":"SiteNavigationElement","name":"Data and security","url":"https://thenextweb.com/data-security"},{"@type":"SiteNavigationElement","name":"Fintech and ecommerce","url":"https://thenextweb.com/fintech-ecommerce","description":"Inside money, markets, and big tech"},{"@type":"SiteNavigationElement","name":"Future of work","url":"https://thenextweb.com/future-of-work","description":"Find The Job That Works For You"},{"@type":"SiteNavigationElement","name":"More","url":"#"},{"@type":"SiteNavigationElement","name":"Startups and technology","url":"https://thenextweb.com/startups-technology","description":"No-nonsense perspectives on startup growth"},{"@type":"SiteNavigationElement","name":"Investors and funding","url":"https://thenextweb.com/investors-funding"},{"@type":"SiteNavigationElement","name":"Government and policy","url":"https://thenextweb.com/government-policy"},{"@type":"SiteNavigationElement","name":"Corporates and innovation","url":"https://thenextweb.com/corporates-innovation"}]},{"@type":"SiteNavigationElement","@id":"https://thenextweb.com/#nav-top","name":"TNW Top Menu","hasPart":[{"@type":"SiteNavigationElement","name":"News","url":"https://thenextweb.com/"},{"@type":"SiteNavigationElement","name":"Events","url":"#"},{"@type":"SiteNavigationElement","name":"TNW Conference","url":"https://thenextweb.com/conference"},{"@type":"SiteNavigationElement","name":"All Events","url":"https://thenextweb.com/events"}]},{"@type":"SiteNavigationElement","@id":"https://thenextweb.com/#nav-right","name":"TNW Secondary Menu","hasPart":[{"@type":"SiteNavigationElement","name":"Newsletters","url":"https://thenextweb.com/newsletters"},{"@type":"SiteNavigationElement","name":"Advertise with us","url":"https://thenextweb.com/partnerships"}]}]}</script>
+    <script>
+        var APP_ENV = {
+            'site_url': 'https://thenextweb.com',
+            'cookie_domain': '.thenextweb.com'
+        };
+    </script>
+</head>
+
+
+<body class="site-tnwNext preload" id="next-top">
+        <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NNKTCH4W"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div id="fb-root"></div>
+
+    <div id="_progress" class="artificial-intelligence"></div>
+
+    <nav class="c-nav has-level2" id="nav" role="navigation" style="top: 0;">
+    <div class="c-nav__level1">
+        <button class="c-nav__menuToggle c-nav__menuToggle--level-1 js-menuToggleLevel" data-nav-level="1" id="nav-menuLevel1" type="button" aria-haspopup="true" aria-controls="overlay__hook" aria-expanded="false">
+            <span class="visually-hidden">Toggle Navigation</span>
+        </button>
+
+        <div class="navLabel_dt">
+            <a class="c-nav__logo" href="/" data-event-category="Article" data-event-action="Navigation bar" data-event-label="TNW Logo" name="TNW Logo" data-event-non-interaction="false">
+                <svg preserveAspectRatio="xMidYMid meet" viewBox="0 0 66 16">
+                    <path d="M32.23993 5A6.00284 6.00284 0 0 1 34 9.24261V16h-6v-5.929a2.00249 2.00249 0 0 0-.58856-1.41424l-2.07239-2.07101A2.00315 2.00315 0 0 0 23.92346 6H22v10h-6V0h8.75189a6 6 0 0 1 4.24268 1.75739zM60 0v5.929a2.00245 2.00245 0 0 1-.58856 1.41418l-2.07385 2.071A1.99969 1.99969 0 0 1 55.9234 10h-2.88214A5.99166 5.99166 0 0 0 54 6.75732V0h-6v5.929a2.00245 2.00245 0 0 1-.58856 1.41418l-2.07385 2.071A1.99969 1.99969 0 0 1 43.9234 10H42V0h-6v16h8.75189a6.003 6.003 0 0 0 4.244-1.75739L51 12.23938V16h5.75189a6.003 6.003 0 0 0 4.244-1.75739l3.244-3.24267A6.00264 6.00264 0 0 0 66 6.75732V0zM0 6h4v10h6V6h4V0H0z"></path>
+                </svg>
+            </a>
+        </div>
+
+        <div class="c-nav__menuContainer c-nav__menuContainer--1" id="overlay__hook">
+            <ul class="c-nav__menu">
+                                <li class="c-nav__menuItem">
+                    <a class="c-nav__menuLink" data-event-category="Navigation bar" data-event-action="News" data-event-label="https://thenextweb.com/" data-event-non-interaction="false" href="https://thenextweb.com/">News</a>
+                </li>
+                                                <li class="c-nav__menuItem has-menu">
+                    <button class="c-nav__menuLink" type="button" aria-haspopup="true" aria-expanded="false">Events</button>
+                    <ul class="c-nav__submenu" role="menu">
+                                                <li class="c-nav__submenuItem">
+                            <a class="c-nav__submenuLink" href="https://thenextweb.com/conference" data-event-category="Navigation bar" data-event-action="TNW Conference" data-event-label="https://thenextweb.com/conference" data-event-non-interaction="false">
+                                <span class="c-nav__submenuLinkTitle" data-event-category="Navigation bar" data-event-action="TNW Conference" data-event-label="https://thenextweb.com/conference" data-event-non-interaction="false">TNW Conference</span>
+                                                            </a>
+                        </li>
+                                                <li class="c-nav__submenuItem">
+                            <a class="c-nav__submenuLink" href="https://thenextweb.com/events" data-event-category="Navigation bar" data-event-action="All Events" data-event-label="https://thenextweb.com/events" data-event-non-interaction="false">
+                                <span class="c-nav__submenuLinkTitle" data-event-category="Navigation bar" data-event-action="All Events" data-event-label="https://thenextweb.com/events" data-event-non-interaction="false">All Events</span>
+                                                            </a>
+                        </li>
+                                            </ul>
+                </li>
+                                            </ul>
+
+                        <hr class="mobile_menu_divider">
+            <ul class="c-nav__menu c-nav__icons has-search">
+                                <li class="c-nav__menuItem c-nav__iconsItem">
+                    <a href="https://thenextweb.com/newsletters" class="c-nav__menuLink" data-event-category="Navigation bar" data-event-action="Newsletter" data-event-label="Newsletters top right - click" data-event-non-interaction="false">
+                        <span data-event-category="Navigation bar" data-event-action="Newsletters" data-event-label="https://thenextweb.com/newsletters" data-event-non-interaction="false" class="c-nav__iconsItem--label">Newsletters</span>
+                    </a>
+                </li>
+                                <li class="c-nav__menuItem c-nav__iconsItem">
+                    <a href="https://thenextweb.com/partnerships" class="c-nav__menuLink">
+                        <span data-event-category="Navigation bar" data-event-action="Advertise with us" data-event-label="https://thenextweb.com/partnerships" data-event-non-interaction="false" class="c-nav__iconsItem--label">Advertise with us</span>
+                    </a>
+                </li>
+                            </ul>
+            
+            <footer class="c-nav__footer">
+                <ul class="c-nav__social">
+                    <li class="c-nav__socialItem"><a class="c-nav__socialLink" href="https://facebook.com/thenextweb" target="_blank" rel="noopener noreferrer" name="Facebook Social Link"><img src="https://static.thenextweb.com/assets/icons/facebook.svg" /></a></li>
+                    <li class="c-nav__socialItem"><a class="c-nav__socialLink" href="https://www.instagram.com/thenextweb" target="_blank" rel="noopener noreferrer" name="Instagram Social Link"><img src="https://static.thenextweb.com/assets/icons/instagram.svg" /></a></li>
+                    <li class="c-nav__socialItem"><a class="c-nav__socialLink" href="https://twitter.com/thenextweb" target="_blank" rel="noopener noreferrer" name="Twitter Social Link"><img src="https://static.thenextweb.com/assets/icons/twitter.svg"></use></img></li>
+                    <li class="c-nav__socialItem"><a class="c-nav__socialLink" href="https://youtube.com/user/thenextweb" target="_blank" rel="noopener noreferrer" name="Youtube Social Link"><img src="https://static.thenextweb.com/assets/icons/youtube.svg" /></a></li>
+                    <li class="c-nav__socialItem"><a class="c-nav__socialLink" href="https://flipboard.com/@thenextweb" target="_blank" rel="noopener noreferrer" name="Flipboard Social Link"><img src="https://static.thenextweb.com/assets/icons/flipboard.svg" /></a></li>
+                    <li class="c-nav__socialItem"><a class="c-nav__socialLink" href="/newsletters" name="Email Social Link"><img src="https://static.thenextweb.com/assets/icons/mail.svg" /></a></li>
+                </ul>
+                <ul class="c-nav__company">
+                    <li class="c-nav__companyItem"><a class="c-nav__companyLink" href="https://thenextweb.homerun.co/" target="_blank" rel="noopener noreferrer">Jobs</a></li>
+                    <li class="c-nav__companyItem"><a class="c-nav__companyLink" href="/cdn-cgi/l/email-protection#21424e4f474453444f4244615549444f4459555644430f424e4c">Contact</a></li>
+                </ul>
+            </footer>
+        </div>
+    </div>
+
+    <div class="c-nav__level2 tnw news">
+        <div class="c-nav__pwd">
+            <h1 class="mb-none">            <a class="c-nav__pwdLogo" href="/">
+                <img src="https://static.thenextweb.com/assets/icons/tnw.svg" width="66" height="16" />
+                <!-- <img src="https://static.thenextweb.com/assets/icons/tnw.svg" /> -->
+            </a>
+            </h1>
+            <span class="c-nav__pwdSection">News</span>
+
+            <a class="c-nav__pwdSite" href="/" title="">
+                <span class="sm:hidden" id="channelName_abbr">News</span>
+                <span class="max-sm:hidden xl:hidden">News</span>
+                <span class="max-xl:hidden" id="channelName_mob">News</span>
+            </a>
+        </div>
+
+ 
+        <div class="c-nav__menuContainer c-nav__menuContainer--2">
+            <ul class="c-nav__menu">
+                                                <li class="c-nav__menuItem">
+                    <a class="c-nav__menuLink" href="https://thenextweb.com/latest" data-event-category="Navigation bar" data-event-action="Latest" data-event-label="https://thenextweb.com/latest" data-event-non-interaction="false">Latest</a>
+                </li>
+                                                                <li class="c-nav__menuItem">
+                    <a class="c-nav__menuLink" href="https://thenextweb.com/deep-tech" data-event-category="Navigation bar" data-event-action="Deep tech" data-event-label="https://thenextweb.com/deep-tech" data-event-non-interaction="false">Deep tech</a>
+                </li>
+                                                                <li class="c-nav__menuItem">
+                    <a class="c-nav__menuLink" href="https://thenextweb.com/sustainability" data-event-category="Navigation bar" data-event-action="Sustainability" data-event-label="https://thenextweb.com/sustainability" data-event-non-interaction="false">Sustainability</a>
+                </li>
+                                                                <li class="c-nav__menuItem">
+                    <a class="c-nav__menuLink" href="https://thenextweb.com/ecosystems" data-event-category="Navigation bar" data-event-action="Ecosystems" data-event-label="https://thenextweb.com/ecosystems" data-event-non-interaction="false">Ecosystems</a>
+                </li>
+                                                                <li class="c-nav__menuItem">
+                    <a class="c-nav__menuLink" href="https://thenextweb.com/data-security" data-event-category="Navigation bar" data-event-action="Data and security" data-event-label="https://thenextweb.com/data-security" data-event-non-interaction="false">Data and security</a>
+                </li>
+                                                                <li class="c-nav__menuItem">
+                    <a class="c-nav__menuLink" href="https://thenextweb.com/fintech-ecommerce" data-event-category="Navigation bar" data-event-action="Fintech and ecommerce" data-event-label="https://thenextweb.com/fintech-ecommerce" data-event-non-interaction="false">Fintech and ecommerce</a>
+                </li>
+                                                                <li class="c-nav__menuItem">
+                    <a class="c-nav__menuLink" href="https://thenextweb.com/future-of-work" data-event-category="Navigation bar" data-event-action="Future of work" data-event-label="https://thenextweb.com/future-of-work" data-event-non-interaction="false">Future of work</a>
+                </li>
+                                                                <li class="c-nav__menuItem has-menu">
+                    <button class="c-nav__menuLink" type="button" aria-haspopup="true" aria-expanded="false">More</button>
+                    <ul class="c-nav__submenu">
+                                                <li class="c-nav__submenuItem">
+                            <a class="c-nav__submenuLink" href="https://thenextweb.com/startups-technology">
+                                <span class="c-nav__submenuLinkTitle" data-event-category="Navigation bar" data-event-action="Startups and technology" data-event-label="https://thenextweb.com/startups-technology" data-event-non-interaction="false">Startups and technology</span>
+                            </a>
+                        </li>
+                                                <li class="c-nav__submenuItem">
+                            <a class="c-nav__submenuLink" href="https://thenextweb.com/investors-funding">
+                                <span class="c-nav__submenuLinkTitle" data-event-category="Navigation bar" data-event-action="Investors and funding" data-event-label="https://thenextweb.com/investors-funding" data-event-non-interaction="false">Investors and funding</span>
+                            </a>
+                        </li>
+                                                <li class="c-nav__submenuItem">
+                            <a class="c-nav__submenuLink" href="https://thenextweb.com/government-policy">
+                                <span class="c-nav__submenuLinkTitle" data-event-category="Navigation bar" data-event-action="Government and policy" data-event-label="https://thenextweb.com/government-policy" data-event-non-interaction="false">Government and policy</span>
+                            </a>
+                        </li>
+                                                <li class="c-nav__submenuItem">
+                            <a class="c-nav__submenuLink" href="https://thenextweb.com/corporates-innovation">
+                                <span class="c-nav__submenuLinkTitle" data-event-category="Navigation bar" data-event-action="Corporates and innovation" data-event-label="https://thenextweb.com/corporates-innovation" data-event-non-interaction="false">Corporates and innovation</span>
+                            </a>
+                        </li>
+                                            </ul>
+                </li>
+                                            </ul>
+            <button class="c-nav__menuScroller" type="button" aria-hidden="true"></button>
+        </div>
+
+
+        
+       
+    </div>
+</nav>
+
+    
+    <div class="o-page" id="main">
+        <div class="o-page__main">
+            
+
+
+
+
+
+<main class="c-channel c-channel--latest o-page__main" id="article_container">
+    <div class="c-articles">
+        <div class="c-articles__backdrop"><div class="c-articles__backdrop--sticky"></div></div>
+
+        
+        
+        <header class="c-header">
+            <div class="o-wrapper">
+                <div class="c-header__text">
+                    <ul class="c-header__tags c-tags c-tags--centered">
+                        <li class="c-tags__tag">
+                            <a class="c-tags__link c-article-leadtag" data-event-category="Article" data-event-action="Tags" data-event-label="Artificial Intelligence" data-event-non-interaction="false" href="/artificial-intelligence">Artificial Intelligence</a>
+                        </li>
+                    </ul>
+                    <h1 class="c-header__heading">Nadella says you pay for AI twice, and Microsoft helped build the trap</h1>
+                                        <p class="c-header__intro">Satya Nadella has coined a term for the quiet cost of enterprise AI: the Reverse Information Paradox. Use a model, he argues, and you pay twice, once in cash and once in the proprietary know-how you feed it. The awkward part is that Microsoft helped build the machine he is warning you about.</p>
+                                        <br/>
+                                        <div><time datetime="July 13, 2026 - 7:02 pm">July 13, 2026 - 7:02 pm</time></div>
+                                    </div>
+                <div aria-hidden="true" class="c-share lg:hidden">
+                    <a class="c-share__link c-share__link--facebook" rel="noopener" target="_blank" href="https://www.facebook.com/sharer/sharer.php?s=100&amp;p[url]=https%3A%2F%2Fthenextweb.com%2Fnews%2Fnadella-reverse-information-paradox-ai-ip%3Futm_source%3Dfacebook%26utm_medium%3Dshare%26utm_campaign%3Darticle-share-button&amp;p[title]=Nadella%20says%20you%20pay%20for%20AI%20twice%2C%20and%20Microsoft%20helped%20build%20the%20trap&amp;p[images][0]=https%3A%2F%2Fmedia.thenextweb.com%2F2026%2F04%2Fmicrosoft-voluntary-retirement-us-workers-ai.avif&amp;u=https%3A%2F%2Fthenextweb.com%2Fnews%2Fnadella-reverse-information-paradox-ai-ip&amp;t=Nadella%20says%20you%20pay%20for%20AI%20twice%2C%20and%20Microsoft%20helped%20build%20the%20trap"><img src="https://static.thenextweb.com/assets/icons/facebook-white.svg" width="20" height="20" title="Share on Facebook" alt="Share on Facebook"></a>
+                    <a class="c-share__link c-share__link--x" rel="noopener" target="_blank" href="https://x.com/intent/post?url=https%3A%2F%2Fthenextweb.com%2Fnews%2Fnadella-reverse-information-paradox-ai-ip%3Futm_source%3Dx%26utm_medium%3Dshare%26utm_campaign%3Darticle-share-button%26referral&amp;via=thenextweb&amp;related=thenextweb&amp;text=Nadella%20says%20you%20pay%20for%20AI%20twice%2C%20and%20Microsoft%20helped%20build%20the%20trap"><img src="https://static.thenextweb.com/assets/icons/twitter-white.svg" width="20" height="20" title="Share on X" alt="Share on X"></a>
+                    <a class="c-share__link c-share__link--flipboard" rel="noopener" target="_blank" href="https://share.flipboard.com/bookmarklet/popout?url=https%3A%2F%2Fthenextweb.com%2Fnews%2Fnadella-reverse-information-paradox-ai-ip%3Futm_source%3Dflipboard%26utm_medium%3Dshare%26utm_campaign%3Darticle-share-button"><img src="https://static.thenextweb.com/assets/icons/flipboard-white.svg" width="20" height="20" title="Share on Flipboard" alt="Share on Flipboard"></a>
+                    <a class="c-share__link c-share__link--linkedin" rel="noopener" target="_blank" href="https://www.linkedin.com/shareArticle/?mini=true&amp;url=https%3A%2F%2Fthenextweb.com%2Fnews%2Fnadella-reverse-information-paradox-ai-ip%3Futm_source%3Dlinkedin%26utm_medium%3Dshare%26utm_campaign%3Darticle-share-button"><img src="https://static.thenextweb.com/assets/icons/linkedin-white.svg" width="20" height="20" title="Share on LinkedIn" alt="Share on LinkedIn"></a>
+                    <a class="c-share__link c-share__link--telegram" rel="noopener" target="_blank" href="https://t.me/share/url?url=https%3A%2F%2Fthenextweb.com%2Fnews%2Fnadella-reverse-information-paradox-ai-ip%3Futm_source%3Dtelegram%26utm_medium%3Dshare%26utm_campaign%3Darticle-share-button"><img src="https://static.thenextweb.com/assets/icons/telegram.svg" width="20" height="20" title="Share on Telegram" alt="Share on Telegram"></a>
+                    <a class="c-share__link c-share__link--mail" href="/cdn-cgi/l/email-protection#9fa0eceafdf5fafceba2d1fefbfaf3f3febaadafecfee6ecbaadafe6f0eabaadafeffee6baadaff9f0edbaadafded6baadafebe8f6fcfabaaddcbaadaffef1fbbaadafd2f6fcedf0ecf0f9ebbaadaff7faf3effafbbaadaffdeaf6f3fbbaadafebf7fabaadafebedfeefb9fef2efa4fdf0fbe6a2f7ebebefecbaacdebaadd9baadd9ebf7faf1fae7ebe8fafdb1fcf0f2baadd9f1fae8ecbaadd9f1fefbfaf3f3feb2edfae9faedecfab2f6f1f9f0edf2feebf6f0f1b2effeedfefbf0e7b2fef6b2f6efbaacd9eaebf2c0ecf0eaedfcfabaacdbfaf2fef6f3baada9eaebf2c0f2fafbf6eaf2baacdbecf7feedfabaada9eaebf2c0fcfef2effef6f8f1baacdbfeedebf6fcf3fab2ecf7feedfab2fdeaebebf0f1"><img src="https://static.thenextweb.com/assets/icons/mail-white.svg" width="20" height="20" title="Share on Email" alt="Share on Email"></a>
+                </div>
+            </div>
+        </header>
+        
+        <div class="o-wrapper mb-4xl">
+            <article class="c-article js-article mt-m" id="articleOutput" style="margin-top: 0px;">
+
+                                                                <div class="c-article__media c-article__growth-mobile">
+                    <figure class="o-media o-media--16:9">
+                                                <img alt="Nadella says you pay for AI twice, and Microsoft helped build the trap" class="js-lazy c-article__mediaImage w-full absolute top-0" src="https://media.thenextweb.com/2026/04/microsoft-voluntary-retirement-us-workers-ai.avif">
+                        
+                                                    <figcaption class="c-article__mediaCredit">
+                                <img class="c-article__mediaCreditIcon" src="https://static.thenextweb.com/assets/icons/camera.svg" alt="Image Credits" title="Image Credits"></img>
+                                                                    <span class="c-article__mediaCreditText">Credit: Microsoft</span>
+                                                            </figcaption>
+                                            </figure>
+                </div>
+                                <div class="screen-size mobile-screen" style="text-align: center"></div>
+                <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>document.getElementsByClassName('tnw-ad-wrapper')[1]?.classList?.add('ad-wrapper__growth-quarters');</script>
+                                
+                
+                <div class="c-article__main max-lg:mb-xxl">
+                    <div class="c-richText c-richText--large" id="article-main-content">
+                        <p><em>Microsoft’s Satya Nadella says every firm using AI is paying for it twice, once in cash, and once in the secrets it hands over to make the thing useful. He calls it the Reverse Information Paradox. He also runs the company that helped build the trap.</em></p>
+<p>Satya Nadella has a warning for everyone buying AI. You are paying for it twice. And the second payment is your crown jewels.</p>
+<p>In a <a href="https://x.com/satyanadella/status/2076323181154230284" target="_blank" rel="nofollow noopener">long essay on X</a> that drew 10 million views, the Microsoft chief laid out an idea he calls the Reverse Information Paradox. It is sharp, a little wonky, and more than a little awkward coming from him.</p>
+<h2>Pay once in cash, once in secrets</h2>
+<p>The name is a riff on the Nobel economist Kenneth Arrow. Arrow’s original paradox was the seller’s problem. To sell information, you often have to reveal it, and once it is revealed, why would anyone pay?</p>
+<p>Nadella flips it. In the AI age, he argues, the risk sits with the buyer. To make a model genuinely useful, you have to feed it your proprietary knowledge. The better you want it to work, the more you feed it.</p>
+<p>So you pay in money, then again in something worth more: the know-how that makes your company yours. “The seller learns more and more about you as you use what you purchased”, he wrote, “while you learn very little about what the seller is learning in return.”</p>
+<h2>The leak you cannot see</h2>
+<p>The clever part is where he says the knowledge escapes. Not through some obvious breach, but through what he calls “exhaust”: the prompts you write, the tools your agents use, and above all the corrections you make when the model gets something wrong.</p>
+<p>Every fix teaches the model. “It’s the kind of knowledge a competitor could never buy”, Nadella wrote, “and the kind that leaks almost imperceptibly: trace by trace, correction by correction, eval by eval.”</p>
+<p>His verdict is blunt. If learning only flows one way, the money flows with it, toward whoever owns the AI, not whoever owns the knowledge.</p>
+<h2>The irony is doing a lot of work</h2>
+<p>Here is the catch. This is Microsoft talking.</p>
+<p>Redmond poured billions into OpenAI and hosted ChatGPT on Azure. Its <a href="https://thenextweb.com/news/microsoft-copilot-andreou-nadella-ai-reset">Copilot</a> assistant is built to reach deep into a company’s email, files and chat. Back in 2024, roughly half of the data chiefs in one survey had paused or curbed Copilot over exactly this fear, <a href="https://www.theregister.com/ai-and-ml/2026/07/13/microsoft-chief-turns-hostile-on-frontier-ai-labs-warns-companies-to-guard-their-ip/5270628" target="_blank" rel="nofollow noopener">as the Register noted</a>.</p>
+<p>To his credit, Nadella names his own side’s double standard. AI labs demand fair-use rights to train on the public web, then restrict customers from doing the same with model outputs. He is not wrong. He is also selling the fix.</p>
+<h2>Nadella’s answer, and his pitch</h2>
+<p>The solution, he says, is a hard “trust boundary” around a company’s data, evals and memory. Nothing crosses it, “not even the intelligence exhaust, without consent.” He borrows a line from Palantir’s Alex Karp about wanting to <a href="https://thenextweb.com/news/palantir-ai-sovereignty-manifesto-tokenmaxxing">own the means of production</a>.</p>
+<p>His checklist runs to five points. Own your evals. Build learning environments inside your own <a href="https://thenextweb.com/news/deliverance-ai-stealth-sovereign-enterprise-ai">tenant boundary</a>. Keep the <a href="https://thenextweb.com/news/n8n-orchestration-layer-ai-model-sovereignty">orchestration layer</a> free of any single model. Then let it all compound. Microsoft, naturally, sells products that do each of these things.</p>
+<p>Strip out the pitch and the core point still holds. This is the same executive who <a href="https://thenextweb.com/news/nadella-ai-giants-eat-economy">turned on the AI giants he helped build</a>. The frontier labs are quietly amassing a fortune in other companies’ know-how. And the firms handing it over are, for now, doing it for free.</p>
+                    </div>
+
+                                        <aside class="c-contributor latest">
+                        <a href="/author/ana-maria-constantin" target="_blank" rel="noopener" data-event-category="Article" data-event-action="Author" data-event-label="Ana Maria Constantin" data-event-non-interaction="false">
+                            <img alt="Ana Maria Constantin" class="c-contributor__photo js-lazy" data-src="https://media.thenextweb.com/2026/03/WhatsApp-Image-2026-03-06-at-11.43.21.avif">
+                            <noscript><img alt="Ana Maria Constantin" class="c-contributor__photo" src="https://media.thenextweb.com/2026/03/WhatsApp-Image-2026-03-06-at-11.43.21.avif"></noscript>
+                        </a>
+                        <div aria-label="Author Bio" class="c-contributor__main">
+                            <h2 class="c-contributor__wrapper">
+                                <span class="c-contributor__heading">Story by</span>
+                                <span class="c-contributor__name">
+                                    <a href="/author/ana-maria-constantin" class="latest">Ana Maria Constantin</a>
+                                </span>
+                            </h2>
+                                                                                    <p class="c-contributor__text">
+                                <input class="c-contributor__expandInput" id="contributorExpandInput123" name="expand" type="checkbox">
+                                <span class="c-contributor__bio c-contributor__bio--truncated">
+                                    With expertise in digital marketing, product management, and branding &amp;amp; identity, Ana Maria Constantin develops strategies that resonate                                                                        <label class="c-contributor__expand artificial-intelligence" for="contributorExpandInput123">(show all)</label>
+                                                                    </span>
+                                <span class="c-contributor__bio c-contributor__bio--full">With expertise in digital marketing, product management, and branding &amp; identity, Ana Maria Constantin develops strategies that resonate with our target audience in the software/SaaS industry. Collaboration and teamwork are paramount to her, as she loves empowering her colleagues to achieve outstanding results and unlock their full potential.</span>
+                            </p>
+                                                    </div>
+                    </aside>
+                    
+                    <div class="c-channel__cta" id="nl-container">
+                        <h2 class="c-channel__ctaHeading text-dark">Get the TNW newsletter</h2>
+                        <p class="c-channel__ctaDescription text-white">Get the most important tech news in your inbox each week.</p>
+                        <div id="in-article-newsletter" style="color: #fff"></div>
+                    </div>
+
+                    
+                                        <h2 class="alsoTaggedIn">Also tagged with</h2>
+                    <br>
+                    <ul class="c-header__tags c-tags c-tags--left">
+                                                <li class="c-tags__tag">
+                            <a class="c-tags__link c-article-leadtag" data-event-category="Article" data-event-action="Tags" data-event-label="Microsoft" data-event-non-interaction="false" href="/topic/microsoft">Microsoft</a>
+                        </li>
+                                            </ul>
+                    
+                    <footer class="c-article__pubDate md:flex md:justify-between">
+                                                <div>Published <time datetime="July 13, 2026 - 7:02 pm">July 13, 2026 - 7:02 pm UTC</time></div>
+                                                <a href="#" data-event-category="Article" data-event-action="Back to top" data-event-label="Back to top - click" data-event-non-interaction="true" class="scrolly latest" data-target="#next-top">Back to top</a>
+                    </footer>
+
+                    <div aria-label="Social share options" class="c-share lg:hidden">
+                        <a aria-label="Share on Facebook" class="c-share__link c-share__link--facebook" rel="noopener" target="_blank" href="https://www.facebook.com/sharer/sharer.php?s=100&amp;p[url]=https%3A%2F%2Fthenextweb.com%2Fnews%2Fnadella-reverse-information-paradox-ai-ip%3Futm_source%3Dfacebook%26utm_medium%3Dshare%26utm_campaign%3Darticle-share-button&amp;p[title]=Nadella%20says%20you%20pay%20for%20AI%20twice%2C%20and%20Microsoft%20helped%20build%20the%20trap&amp;p[images][0]=https%3A%2F%2Fmedia.thenextweb.com%2F2026%2F04%2Fmicrosoft-voluntary-retirement-us-workers-ai.avif&amp;u=https%3A%2F%2Fthenextweb.com%2Fnews%2Fnadella-reverse-information-paradox-ai-ip&amp;t=Nadella%20says%20you%20pay%20for%20AI%20twice%2C%20and%20Microsoft%20helped%20build%20the%20trap"><img src="https://static.thenextweb.com/assets/icons/facebook-white.svg" width="20" height="20" title="Share on Facebook" alt="Share on Facebook"></a>
+                        <a aria-label="Share on X" class="c-share__link c-share__link--x" rel="noopener" target="_blank" href="https://x.com/intent/post?url=https%3A%2F%2Fthenextweb.com%2Fnews%2Fnadella-reverse-information-paradox-ai-ip%3Futm_source%3Dx%26utm_medium%3Dshare%26utm_campaign%3Darticle-share-button%26referral&amp;via=thenextweb&amp;related=thenextweb&amp;text=Nadella%20says%20you%20pay%20for%20AI%20twice%2C%20and%20Microsoft%20helped%20build%20the%20trap"><img src="https://static.thenextweb.com/assets/icons/twitter-white.svg" width="20" height="20" title="Share on X" alt="Share on X"></a>
+                        <a aria-label="Share on Flipboard" class="c-share__link c-share__link--flipboard" rel="noopener" target="_blank" href="https://share.flipboard.com/bookmarklet/popout?url=https%3A%2F%2Fthenextweb.com%2Fnews%2Fnadella-reverse-information-paradox-ai-ip%3Futm_source%3Dflipboard%26utm_medium%3Dshare%26utm_campaign%3Darticle-share-button"><img src="https://static.thenextweb.com/assets/icons/flipboard-white.svg" width="20" height="20" title="Share on Flipboard" alt="Share on Flipboard"></a>
+                        <a aria-label="Share on Linkedin" class="c-share__link c-share__link--linkedin" rel="noopener" target="_blank" href="https://www.linkedin.com/shareArticle/?mini=true&amp;url=https%3A%2F%2Fthenextweb.com%2Fnews%2Fnadella-reverse-information-paradox-ai-ip%3Futm_source%3Dlinkedin%26utm_medium%3Dshare%26utm_campaign%3Darticle-share-button"><img src="https://static.thenextweb.com/assets/icons/linkedin-white.svg" width="20" height="20" title="Share on LinkedIn" alt="Share on LinkedIn"></a>
+                        <a aria-label="Share on Telegram" class="c-share__link c-share__link--telegram" rel="noopener" target="_blank" href="https://t.me/share/url?url=https%3A%2F%2Fthenextweb.com%2Fnews%2Fnadella-reverse-information-paradox-ai-ip%3Futm_source%3Dtelegram%26utm_medium%3Dshare%26utm_campaign%3Darticle-share-button"><img src="https://static.thenextweb.com/assets/icons/telegram.svg" width="20" height="20" title="Share on Telegram" alt="Share on Telegram"></a>
+                        <a aria-label="Share via Email" class="c-share__link c-share__link--mail" href="/cdn-cgi/l/email-protection#c0ffb3b5a2aaa5a3b4fd8ea1a4a5acaca1e5f2f0b3a1b9b3e5f2f0b9afb5e5f2f0b0a1b9e5f2f0a6afb2e5f2f08189e5f2f0b4b7a9a3a5e5f283e5f2f0a1aea4e5f2f08da9a3b2afb3afa6b4e5f2f0a8a5acb0a5a4e5f2f0a2b5a9aca4e5f2f0b4a8a5e5f2f0b4b2a1b0e6a1adb0fba2afa4b9fda8b4b4b0b3e5f381e5f286e5f286b4a8a5aea5b8b4b7a5a2eea3afade5f286aea5b7b3e5f286aea1a4a5acaca1edb2a5b6a5b2b3a5eda9aea6afb2ada1b4a9afaeedb0a1b2a1a4afb8eda1a9eda9b0e5f386b5b4ad9fb3afb5b2a3a5e5f384a5ada1a9ace5f2f6b5b4ad9fada5a4a9b5ade5f384b3a8a1b2a5e5f2f6b5b4ad9fa3a1adb0a1a9a7aee5f384a1b2b4a9a3aca5edb3a8a1b2a5eda2b5b4b4afae"><img src="https://static.thenextweb.com/assets/icons/mail-white.svg" width="20" height="20" title="Share on Email" alt="Share on Email"></a>
+                    </div>
+                </div>
+
+                <aside aria-hidden="true" class="c-article__side">
+                                        <aside class="c-article__author">
+                        <a href="/author/ana-maria-constantin" class="artificial-intelligence" data-event-category="Article" data-event-action="Author" data-event-label="Ana Maria Constantin" data-event-non-interaction="false">
+                            <img alt="Ana Maria Constantin" id="duotone" width="96" height="96" class="c-article__authorImage blend-blue-dark js-lazy" data-src="https://media.thenextweb.com/2026/03/WhatsApp-Image-2026-03-06-at-11.43.21.avif">
+                            <noscript><img alt="Ana Maria Constantin" id="duotone" width="96" height="96" class="c-article__authorImage blend-blue-dark" src="https://media.thenextweb.com/2026/03/WhatsApp-Image-2026-03-06-at-11.43.21.avif"></noscript>
+                            <span class="c-article__authorHeading">Story by</span>
+                            <span class="c-article__authorName latest">Ana Maria Constantin</span>
+                        </a>
+                    </aside>
+                                        <div class="c-engage">
+                        <a class="c-engage__link" rel="noopener" target="_blank" data-event-category="Article" data-event-action="Share" data-event-label="Facebook" data-event-non-interaction="false" href="https://www.facebook.com/sharer/sharer.php?s=100&amp;p[url]=https%3A%2F%2Fthenextweb.com%2Fnews%2Fnadella-reverse-information-paradox-ai-ip%3Futm_source%3Dfacebook%26utm_medium%3Dshare%26utm_campaign%3Darticle-share-button&amp;p[title]=Nadella%20says%20you%20pay%20for%20AI%20twice%2C%20and%20Microsoft%20helped%20build%20the%20trap&amp;p[images][0]=https%3A%2F%2Fmedia.thenextweb.com%2F2026%2F04%2Fmicrosoft-voluntary-retirement-us-workers-ai.avif&amp;u=https%3A%2F%2Fthenextweb.com%2Fnews%2Fnadella-reverse-information-paradox-ai-ip&amp;t=Nadella%20says%20you%20pay%20for%20AI%20twice%2C%20and%20Microsoft%20helped%20build%20the%20trap"><img src="https://static.thenextweb.com/assets/icons/facebook.svg" width="20" height="20" title="Share on Facebook" alt="Share on Facebook"></a>
+                        <a class="c-engage__link" rel="noopener" target="_blank" data-event-category="Article" data-event-action="Share" data-event-label="X" data-event-non-interaction="false" href="https://x.com/intent/post?url=https%3A%2F%2Fthenextweb.com%2Fnews%2Fnadella-reverse-information-paradox-ai-ip%3Futm_source%3Dx%26utm_medium%3Dshare%26utm_campaign%3Darticle-share-button%26referral&amp;via=thenextweb&amp;related=thenextweb&amp;text=Nadella%20says%20you%20pay%20for%20AI%20twice%2C%20and%20Microsoft%20helped%20build%20the%20trap"><img src="https://static.thenextweb.com/assets/icons/twitter.svg" width="20" height="20" title="Share on X" alt="Share on X"></a>
+                        <a class="c-engage__link" rel="noopener" target="_blank" data-event-category="Article" data-event-action="Share" data-event-label="Linkedin" data-event-non-interaction="false" href="https://www.linkedin.com/shareArticle/?mini=true&amp;url=https%3A%2F%2Fthenextweb.com%2Fnews%2Fnadella-reverse-information-paradox-ai-ip%3Futm_source%3Dlinkedin%26utm_medium%3Dshare%26utm_campaign%3Darticle-share-button"><img src="https://static.thenextweb.com/assets/icons/linkedin-white.svg" width="20" height="20" title="Share on LinkedIn" alt="Share on LinkedIn"></a>
+                        <a class="c-engage__link" rel="noopener" target="_blank" data-event-category="Article" data-event-action="Share" data-event-label="Flipboard" data-event-non-interaction="false" href="https://share.flipboard.com/bookmarklet/popout?url=https%3A%2F%2Fthenextweb.com%2Fnews%2Fnadella-reverse-information-paradox-ai-ip%3Futm_source%3Dflipboard%26utm_medium%3Dshare%26utm_campaign%3Darticle-share-button"><img src="https://static.thenextweb.com/assets/icons/flipboard.svg" width="20" height="20" title="Share on Flipboard" alt="Share on Flipboard"></a>
+                        <a class="c-engage__link" rel="noopener" target="_blank" data-event-category="Article" data-event-action="Share" data-event-label="Telegram" data-event-non-interaction="false" href="https://t.me/share/url?url=https%3A%2F%2Fthenextweb.com%2Fnews%2Fnadella-reverse-information-paradox-ai-ip%3Futm_source%3Dtelegram%26utm_medium%3Dshare%26utm_campaign%3Darticle-share-button"><img src="https://static.thenextweb.com/assets/icons/telegram.svg" width="20" height="20" title="Share on Telegram" alt="Share on Telegram"></a>
+                        <a class="c-engage__link" data-event-category="Article" data-event-action="Share" data-event-label="Email" data-event-non-interaction="false" href="/cdn-cgi/l/email-protection#a798d4d2c5cdc2c4d39ae9c6c3c2cbcbc6829597d4c6ded4829597dec8d2829597d7c6de829597c1c8d5829597e6ee829597d3d0cec4c28295e4829597c6c9c3829597eacec4d5c8d4c8c1d3829597cfc2cbd7c2c3829597c5d2cecbc3829597d3cfc2829597d3d5c6d781c6cad79cc5c8c3de9acfd3d3d7d48294e68295e18295e1d3cfc2c9c2dfd3d0c2c589c4c8ca8295e1c9c2d0d48295e1c9c6c3c2cbcbc68ad5c2d1c2d5d4c28acec9c1c8d5cac6d3cec8c98ad7c6d5c6c3c8df8ac6ce8aced78294e1d2d3caf8d4c8d2d5c4c28294e3c2cac6cecb829591d2d3caf8cac2c3ced2ca8294e3d4cfc6d5c2829591d2d3caf8c4c6cad7c6cec0c98294e3c6d5d3cec4cbc28ad4cfc6d5c28ac5d2d3d3c8c9"><img src="https://static.thenextweb.com/assets/icons/mail.svg" width="20" height="20" title="Share on Email" alt="Share on Email"></a>
+                    </div>
+                </aside>
+
+                <aside class="c-split__side mb-m" id="sidebar">
+
+                    <div class="c-split__sticky">
+
+                                                
+                        <aside aria-label="Popular articles" class="sidebarRelated">
+                            <h2 class="c-bodyNews__heading mb-l">Popular articles</h2>
+                            <ol>
+                                                                <li class="c-listItem">
+                                    <span class="relatedIndex tnw">1</span>
+                                    <div class="c-listItem__text">
+                                        <h3 class="c-listItem__heading"><a class="title_link" href="/news/google-gemma-translator-offline-raspberry-pi-antigravity">Google built an AI translator that runs entirely offline on a Raspberry Pi</a></h3>
+                                    </div>
+                                </li>
+                                                                <li class="c-listItem">
+                                    <span class="relatedIndex tnw">2</span>
+                                    <div class="c-listItem__text">
+                                        <h3 class="c-listItem__heading"><a class="title_link" href="/news/gravity-ai-ads-30-5m-series-a-agent-to-agent">Gravity raised $30.5M to place ads inside AI chatbots. Its next product targets the bots themselves.</a></h3>
+                                    </div>
+                                </li>
+                                                                <li class="c-listItem">
+                                    <span class="relatedIndex tnw">3</span>
+                                    <div class="c-listItem__text">
+                                        <h3 class="c-listItem__heading"><a class="title_link" href="/news/aschenbrenner-autopilot-retail-copy-trading-ai-portfolio">His AI fund lost 67% in a month. Thousands still copy his trades</a></h3>
+                                    </div>
+                                </li>
+                                                                <li class="c-listItem">
+                                    <span class="relatedIndex tnw">4</span>
+                                    <div class="c-listItem__text">
+                                        <h3 class="c-listItem__heading"><a class="title_link" href="/news/chatgpt-free-unlimited-text-chats-gpt-5-6-luna-default">OpenAI removes the daily limit on free ChatGPT chats and upgrades the default model to GPT-5.6 Luna</a></h3>
+                                    </div>
+                                </li>
+                                                                <li class="c-listItem">
+                                    <span class="relatedIndex tnw">5</span>
+                                    <div class="c-listItem__text">
+                                        <h3 class="c-listItem__heading"><a class="title_link" href="/news/adobe-chatgpt-plugin-70-tools-creative-openai">Adobe just put more than 70 of its tools inside ChatGPT</a></h3>
+                                    </div>
+                                </li>
+                                                            </ol>
+                        </aside>
+                                                                    </div>
+                </aside>
+            </article>
+        </div>
+    </div>
+
+    <aside aria-label="Related Articles" class="c-article__suggested">
+    <div class="c-nextRelatedGrid">
+        <section class="o-wrapper o-wrapper--wide">
+            <header class="c-bodyNews__header">
+                <h2 class="c-bodyNews__heading">Related Articles</h2>
+            </header>
+            <div class="c-showcase__grid">
+                <section class="c-showcase__grid c-showcase__scroller js-parallaxRoot">
+                                        <article class="c-showcase__article">
+                        <div class="c-card c-card--visual">
+                            <a class="c-card__image js-parallax o-media md:o-media--stretch relcon_link_fix" data-event-non-interaction="false" href="/news/google-gemma-translator-offline-raspberry-pi-antigravity">
+                                <img loading="lazy" class="c-card__imageImage js-parallaxLayer o-parallax__layer js-lazy" src="https://media.thenextweb.com/2026/08/google-gemma-translator-offline-raspberry-pi-antigravity.avif" alt="Google built an AI translator that runs entirely offline on a Raspberry Pi"/>
+                            </a>
+                            <header class="c-card__header">
+                                <span class="c-card__label">artificial-intelligence</span>
+                                <h3 class="c-card__heading">
+                                    <a href="/news/google-gemma-translator-offline-raspberry-pi-antigravity" tabindex="-1">Google built an AI translator that runs entirely offline on a Raspberry Pi</a>
+                                </h3>
+                            </header>
+                        </div>
+                    </article>
+                                        <article class="c-showcase__article">
+                        <div class="c-card c-card--visual">
+                            <a class="c-card__image js-parallax o-media md:o-media--stretch relcon_link_fix" data-event-non-interaction="false" href="/news/gravity-ai-ads-30-5m-series-a-agent-to-agent">
+                                <img loading="lazy" class="c-card__imageImage js-parallaxLayer o-parallax__layer js-lazy" src="https://media.thenextweb.com/2026/08/gravity-ai-ads-30-5m-series-a-agent-to-agent.avif" alt="Gravity raised $30.5M to place ads inside AI chatbots. Its next product targets the bots themselves."/>
+                            </a>
+                            <header class="c-card__header">
+                                <span class="c-card__label">artificial-intelligence</span>
+                                <h3 class="c-card__heading">
+                                    <a href="/news/gravity-ai-ads-30-5m-series-a-agent-to-agent" tabindex="-1">Gravity raised $30.5M to place ads inside AI chatbots. Its next product targets the bots themselves.</a>
+                                </h3>
+                            </header>
+                        </div>
+                    </article>
+                                        <article class="c-showcase__article">
+                        <div class="c-card c-card--visual">
+                            <a class="c-card__image js-parallax o-media md:o-media--stretch relcon_link_fix" data-event-non-interaction="false" href="/news/aschenbrenner-autopilot-retail-copy-trading-ai-portfolio">
+                                <img loading="lazy" class="c-card__imageImage js-parallaxLayer o-parallax__layer js-lazy" src="https://media.thenextweb.com/2026/07/Leopold-Aschenbrenner.avif" alt="His AI fund lost 67% in a month. Thousands still copy his trades"/>
+                            </a>
+                            <header class="c-card__header">
+                                <span class="c-card__label">insider</span>
+                                <h3 class="c-card__heading">
+                                    <a href="/news/aschenbrenner-autopilot-retail-copy-trading-ai-portfolio" tabindex="-1">His AI fund lost 67% in a month. Thousands still copy his trades</a>
+                                </h3>
+                            </header>
+                        </div>
+                    </article>
+                                        <article class="c-showcase__article">
+                        <div class="c-card c-card--visual">
+                            <a class="c-card__image js-parallax o-media md:o-media--stretch relcon_link_fix" data-event-non-interaction="false" href="/news/chatgpt-free-unlimited-text-chats-gpt-5-6-luna-default">
+                                <img loading="lazy" class="c-card__imageImage js-parallaxLayer o-parallax__layer js-lazy" src="https://media.thenextweb.com/2026/08/chatgpt-free-unlimited-text-chats-gpt-5-6-luna-default2.avif" alt="OpenAI removes the daily limit on free ChatGPT chats and upgrades the default model to GPT-5.6 Luna"/>
+                            </a>
+                            <header class="c-card__header">
+                                <span class="c-card__label">apps</span>
+                                <h3 class="c-card__heading">
+                                    <a href="/news/chatgpt-free-unlimited-text-chats-gpt-5-6-luna-default" tabindex="-1">OpenAI removes the daily limit on free ChatGPT chats and upgrades the default model to GPT-5.6 Luna</a>
+                                </h3>
+                            </header>
+                        </div>
+                    </article>
+                                        <article class="c-showcase__article">
+                        <div class="c-card c-card--visual">
+                            <a class="c-card__image js-parallax o-media md:o-media--stretch " data-event-non-interaction="false" href="/news/adobe-chatgpt-plugin-70-tools-creative-openai">
+                                <img loading="lazy" class="c-card__imageImage js-parallaxLayer o-parallax__layer js-lazy" src="https://media.thenextweb.com/2026/06/Adobe-banner.avif" alt="Adobe just put more than 70 of its tools inside ChatGPT"/>
+                            </a>
+                            <header class="c-card__header">
+                                <span class="c-card__label">artificial-intelligence</span>
+                                <h3 class="c-card__heading">
+                                    <a href="/news/adobe-chatgpt-plugin-70-tools-creative-openai" tabindex="-1">Adobe just put more than 70 of its tools inside ChatGPT</a>
+                                </h3>
+                            </header>
+                        </div>
+                    </article>
+                                    </section>
+            </div>
+        </section>
+    </div>
+</aside>
+</main>
+
+        </div>
+    </div>
+
+    <footer class="c-footer">
+        <div class="o-wrapper">
+            <div class="o-grid o-grid--gap-l">
+                <div class="o-grid__col lg:o-grid__col--1/2">
+                    <div class="c-footer__logoContact">
+                        <div>
+                            <a class="c-footer__logo" data-event-category="Footer" data-event-action="TNW Logo" data-event-label="Navigation" data-event-non-interaction="false" href="/" title="TNW" tabindex="-1">
+				<img src="https://static.thenextweb.com/assets/icons/tnw-white.svg" width="160" height="39" /> 
+                            </a>
+                            <p class="c-footer__tagline">The heart of tech</p>
+                        </div>
+                        <div>
+                            <ul class="c-footer__contact">
+                                <li class="c-footer__contactItem"><a class="c-footer__contactLink" data-event-category="Footer" data-event-action="Socials" data-event-label="Facebook" href="https://facebook.com/thenextweb" target="_blank" rel="noopener noreferrer" name="Facebook Contact Icon"><img src="https://static.thenextweb.com/assets/icons/facebook-white.svg" width="24" height="24" /></a></li>
+                                <li class="c-footer__contactItem"><a class="c-footer__contactLink" data-event-category="Footer" data-event-action="Socials" data-event-label="Instagram" href="https://www.instagram.com/thenextweb/" target="_blank" rel="noopener noreferrer" name="Instagram Contact Icon"><img src="https://static.thenextweb.com/assets/icons/instagram-white.svg" width="24" height="24" /></a></li>
+                                <li class="c-footer__contactItem"><a class="c-footer__contactLink" data-event-category="Footer" data-event-action="Socials" data-event-label="Twitter" href="https://twitter.com/thenextweb" target="_blank" rel="noopener noreferrer" name="Twitter Contact Icon"><img src="https://static.thenextweb.com/assets/icons/twitter-white.svg" width="24" height="24" /></a></li>
+                                <li class="c-footer__contactItem"><a class="c-footer__contactLink" data-event-category="Footer" data-event-action="Socials" data-event-label="Youtube" href="https://youtube.com/user/thenextweb" target="_blank" rel="noopener noreferrer" name="Youtube Contact Icon"><img src="https://static.thenextweb.com/assets/icons/youtube-white.svg" width="24" height="24" /></li>
+                                <li class="c-footer__contactItem"><a class="c-footer__contactLink" data-event-category="Footer" data-event-action="Socials" data-event-label="Flipboard" href="https://flipboard.com/@thenextweb" target="_blank" rel="noopener noreferrer" name="Flipboard Contact Icon"><img src="https://static.thenextweb.com/assets/icons/flipboard-white.svg" width="24" height="24" /></a></li>
+                                <li class="c-footer__contactItem"><a class="c-footer__contactLink" data-event-category="Footer" data-event-action="Socials" data-event-label="Mail" href="/newsletters" name="Email Footer Link"><img src="https://static.thenextweb.com/assets/icons/mail-white.svg" width="24" height="24" /></a></li>
+                                <li class="c-footer__contactItem"><a class="c-footer__contactLink" data-event-category="Footer" data-event-action="Socials" data-event-label="Linkedin" href="https://www.linkedin.com/company/the-next-web" target="_blank" rel="noopener noreferrer" name="LinkedIn Contact Icon"><img src="https://static.thenextweb.com/assets/icons/linkedin-white.svg" width="24" height="24" /></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <br>
+
+                <div class="o-grid__col--1/2 lg:o-grid__col--1/4 more">
+                    <h2 class="c-footer__heading">More TNW</h2>
+                    <ul class="c-footer__menu">
+                        <li><a class="c-footer__menuLink" href="/latest" data-event-category="Footer" data-event-action="More TNW" data-event-label="Media" data-event-non-interaction="false">Media</a></li>
+                        <li><a class="c-footer__menuLink" href="/events" data-event-category="Footer" data-event-action="More TNW" data-event-label="Events" data-event-non-interaction="false">Events</a></li>
+                        <li><a class="c-footer__menuLink" href="/newsletters" data-event-category="Footer" data-event-action="More TNW" data-event-label="Newsletters" data-event-non-interaction="false">Newsletters</a></li>
+                    </ul>
+                </div>
+
+                <div class="o-grid__col--1/2 lg:o-grid__col--1/4 about">
+                    <h2 class="c-footer__heading">About TNW</h2>
+                    <ul class="c-footer__menu">
+                        <li><a class="c-footer__menuLink" data-event-category="Footer" data-event-action="About TNW" data-event-label="Advertise with us" data-event-non-interaction="false" href="/partnerships" name="Advertise with us">Advertise with us</a></li>
+                        <li><a class="c-footer__menuLink" data-event-category="Footer" data-event-action="About TNW" data-event-label="Terms &amp; Conditions" data-event-non-interaction="false" href="/terms-and-conditions" name="Terms &amp; Conditions">Terms &amp; Conditions</a></li>
+                        <li><a class="c-footer__menuLink" data-event-category="Footer" data-event-action="About TNW" data-event-label="Cookie Statement" data-event-non-interaction="false" href="/cookie-statement" name="Cookie Statement">Cookie Statement</a></li>
+                        <li><a class="c-footer__menuLink" data-event-category="Footer" data-event-action="About TNW" data-event-label="Privacy Statement" data-event-non-interaction="false" href="/privacy-statement" name="Privacy Statement">Privacy Statement</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="c-footer__legal max-md:px-l">
+            <p>A Tekpon Company</p>
+            <p>Copyright &copy; 2006&mdash;2026, Cogneve, INC. Made with &lt;3 in Amsterdam.</p> 
+        </div>
+    </footer>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://static.thenextweb.com/assets/next/js/base.js" async defer></script>
+
+    <script>
+        var ENV = {
+            "paths": {
+                "assets": "/assets"
+            }
+        };
+    </script>
+
+    <script>
+    const channelArticlesList = document.getElementById('article_container');
+
+    function timeOutWrapper() {
+        document.addEventListener('DOMContentLoaded', function() {
+            document.body.classList.remove('preload', 'render-canvas');
+        });
+
+        function callback(mutationsList, observer) {
+            mutationsList.forEach(mutation => {
+                if (mutation.attributeName === 'class') {
+                    if (document.body.classList.contains('is-canvas')) {
+                        channelArticlesList.classList.add('render-canvas');
+                    }
+                }
+            });
+        }
+
+        const mutationObserver = new MutationObserver(callback);
+        mutationObserver.observe(document.body, { attributes: true });
+    }
+
+    timeOutWrapper();
+</script>
+        
+    <script>
+        (function() {
+            function initCalendlyButtons() {
+                const calendlyButtons = document.querySelectorAll('.book-call[data-platform="calendly"][data-calendly]');
+                if (!calendlyButtons.length) return;
+                calendlyButtons.forEach(button => {
+                    button.addEventListener('click', openCalendly);
+                });
+            }
+
+            function openCalendly(e) {
+                const button = e.currentTarget;
+                const url = button.dataset.calendly;
+                if (url && typeof Calendly !== 'undefined') {
+                    Calendly.initPopupWidget({url: url});
+                } else {
+                    console.error('Calendly URL missing or Calendly not loaded');
+                }
+            }
+
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', initCalendlyButtons);
+            } else {
+                initCalendlyButtons();
+            }
+        })();
+    </script>
+</body>
+</html>

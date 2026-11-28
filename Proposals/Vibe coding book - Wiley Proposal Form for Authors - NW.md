@@ -5,7 +5,7 @@ Magentanetwork@Gmail.com)**
 
 **Working Title:** Coder with Vibes \| Not a Vibe Coder
 
-**Author(s)** **Main Author -** Muhammad Danyal (\'Sage\') Khan, Rahim
+**Author(s)** **Main Author -** Dan "Sage" Khan, Rahim
 Ali, Ayesha Zeeshan
 
 **Websites** **LinkedIn:**
@@ -18,7 +18,7 @@ Ali, Ayesha Zeeshan
 
 **Postal Address:** Granada
 
-**Brief Author Biography:** Muhammad Danyal (\'Sage\') Khan, a Marie
+**Brief Author Biography:** Dan "Sage" Khan, a Marie
 Curie PhD Scholar at Universidad de Granada at IPM Labs
 (<http://ipmlab.ugr.es/> see list of researchers), is a dynamic
 professional with extensive experience spanning Cyber Security, Info Sec
@@ -205,7 +205,7 @@ those who leverage AI\'s power with critical judgment and a deep
 understanding of quality and security, rather than being mere \"Vibe
 Coders\" who blindly accept AI output.
 
-Authored by Muhammad Danyal (\'Sage\') Khan, an AI Scientist, Cyber
+Authored by Dan "Sage" Khan, an AI Scientist, Cyber
 Warrior, Lead Auditor, and author with extensive hands-on experience in
 LLMs, DevOps, and secure communications, and having been trained by
 Linux kernel writers, this book brings an unparalleled blend of academic

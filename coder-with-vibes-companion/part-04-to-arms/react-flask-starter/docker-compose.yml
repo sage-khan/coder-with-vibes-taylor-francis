@@ -1,0 +1,57 @@
+# Runs the app the way Chapter 21 actually specifies it: Postgres, chosen
+# as a deliberate decision for its transaction guarantee, not the SQLite
+# default that backend/app.py falls back to for zero-setup local runs.
+#
+#   docker compose up --build
+#
+# Frontend:  http://localhost:8080
+# Backend:   http://localhost:5000
+# Postgres:  localhost:5432 (user/password/db: client_tracker)
+
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: client_tracker
+      POSTGRES_PASSWORD: client_tracker
+      POSTGRES_DB: client_tracker
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U client_tracker"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build: ./backend
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgresql+psycopg2://client_tracker:client_tracker@db:5432/client_tracker
+      OVERDUE_DAYS: "14"
+      # Left on for convenience so the compose stack isn't empty on first
+      # run either; set to "false" here if this ever gets closer to a real
+      # deployment than "one small internal VPS."
+      ENABLE_SEED_ROUTE: "true"
+    ports:
+      - "5000:5000"
+    depends_on:
+      db:
+        condition: service_healthy
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_BASE_URL: http://localhost:5000
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    depends_on:
+      - backend
+
+volumes:
+  db_data:

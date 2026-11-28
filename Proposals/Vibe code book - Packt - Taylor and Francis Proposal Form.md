@@ -314,7 +314,7 @@ leverage these tools.
     foundational engineering and ethical oversight. This book is
     perfectly positioned to serve this evolving, critical market need.
 
-**Biography:** Muhammad Danyal (\'Sage\') Khan, a Marie Curie PhD
+**Biography:** Dan "Sage" Khan, a Marie Curie PhD
 Scholar at Universidad de Granada, is a dynamic professional at the
 forefront of AI and cybersecurity. With a rich background spanning AI
 science, cyber warfare, information security audits, and DevOps, he

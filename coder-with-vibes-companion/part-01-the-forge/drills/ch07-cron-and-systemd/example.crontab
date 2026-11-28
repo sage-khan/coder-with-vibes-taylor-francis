@@ -1,0 +1,10 @@
+# Chapter 7 DRILL: nightly backup, 2:15 AM every day.
+#
+# Install with: crontab -e, then paste this line (adjust the two paths
+# to wherever you cloned this repository and wherever you want backups
+# kept). Cron doesn't load your normal shell environment, so both paths
+# below must be absolute, a common first mistake this comment exists to
+# preempt.
+#
+# minute hour day month weekday   command
+15 2 * * *   /path/to/ch07-cron-and-systemd/backup.sh /path/to/source/dir /path/to/backup/dir >> /var/log/ch07-backup.log 2>&1

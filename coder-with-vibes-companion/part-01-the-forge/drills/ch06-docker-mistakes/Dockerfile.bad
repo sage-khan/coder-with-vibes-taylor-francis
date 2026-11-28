@@ -1,0 +1,32 @@
+# Chapter 6 DRILL, "second stretch": every known issue committed on purpose.
+#
+# Do not use this as a template. It exists to be built, inspected, and
+# fixed one issue at a time; see README.md for the verification commands
+# that prove each fix actually changed something.
+#
+# Issue 1: unpinned "latest" tag. A rebuild months from now can silently
+# pull an incompatible version.
+FROM python:latest
+
+WORKDIR /app
+
+# Issue 2: a secret baked into a layer via a build ARG/RUN. Recoverable
+# forever from this layer's history, even though it's never used again
+# after this line. DUMMY_DEMO_KEY is not a real credential.
+ARG API_KEY=DUMMY_DEMO_KEY_never_a_real_secret
+RUN echo "API key for this build: ${API_KEY}" > /app/build-log.txt
+
+# Issue 3: no multi-stage build, and no slim base, so build tooling and
+# the full Python image both end up in the final, shipped image.
+COPY app/requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY app/ .
+
+# Issue 4: runs as root. No USER instruction anywhere in this file, so
+# the default (root) is what actually ships.
+
+# Issue 5: no HEALTHCHECK. An orchestrator has no way to know this
+# container is actually serving traffic versus merely still running.
+
+CMD ["python", "app.py"]

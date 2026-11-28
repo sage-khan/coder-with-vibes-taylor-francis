@@ -1,0 +1,61 @@
+name: react-flask-app
+
+# Chapter 24's DRILL asks for exactly this shape: lint and test on every PR,
+# build and tag on merge, applied here to Chapter 21's solution app.
+
+on:
+  pull_request:
+    paths:
+      - "part-04-to-arms/react-flask-solution/**"
+  push:
+    branches: [main]
+    paths:
+      - "part-04-to-arms/react-flask-solution/**"
+
+defaults:
+  run:
+    working-directory: part-04-to-arms/react-flask-solution
+
+jobs:
+  test-backend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: part-04-to-arms/react-flask-solution/backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - run: pip install ruff
+      - run: ruff check .
+      - run: pytest tests/ -v
+
+  test-frontend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: part-04-to-arms/react-flask-solution/frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: npm ci
+      - run: npm run build
+
+  build-and-tag:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: [test-backend, test-frontend]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build backend image, tagged with the commit SHA
+        run: docker build -t react-flask-backend:${{ github.sha }} part-04-to-arms/react-flask-solution/backend
+      - name: Build frontend image, tagged with the commit SHA
+        run: docker build -t react-flask-frontend:${{ github.sha }} part-04-to-arms/react-flask-solution/frontend
+      # A real deployment step (push to a registry, roll out to a host) belongs here.
+      # Left out deliberately: it depends on infrastructure this companion repo
+      # doesn't own, and Chapter 24's own DRILL asks the reader to add it themselves,
+      # including a tested rollback to the previous known-good tag.

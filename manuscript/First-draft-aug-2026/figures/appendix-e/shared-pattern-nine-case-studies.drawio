@@ -1,0 +1,169 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Shared Four-Box Pattern" id="sfp1">
+    <mxGraphModel dx="1400" dy="1400" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1610" pageHeight="1520" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+                <mxCell id="h0" value="CASE STUDY" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#666666;fontColor=#ffffff;strokeColor=#333333;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="70" width="230" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h1" value="RULE FILE / IDENTITY" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#666666;fontColor=#ffffff;strokeColor=#333333;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="250" y="70" width="330" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h2" value="MEMORY" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#666666;fontColor=#ffffff;strokeColor=#333333;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="580" y="70" width="330" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h3" value="CONTEXT / CURRENT STATE" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#666666;fontColor=#ffffff;strokeColor=#333333;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="910" y="70" width="330" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h4" value="WORKFLOW / PROCEDURE" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#666666;fontColor=#ffffff;strokeColor=#333333;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="70" width="330" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="r1l" value="TEXT2OFFICEPROCESSOR
+(documents / slides)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="130" width="230" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c1" value="Core principle: deterministic rendering, no LLM hallucination in the final output" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="250" y="130" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c2" value="docs/architecture.drawio, a changelog, a diagnostics log of bugs found and fixed" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="580" y="130" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c3" value="The analyze command inspects a template's exact placeholders before authoring content" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="910" y="130" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c4" value="5-stage pipeline: Preprocess &#8594; Normalize &#8594; Plan &#8594; Engine &#8594; Validate" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="130" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r2l" value="COURSES AT SCALE
+(slides + video scripts, batch)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#b0e3e6;strokeColor=#0b8299;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="280" width="230" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c1" value="Same rule file and five-stage pipeline as Text2OfficeProcessor, run in batch mode" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#0b8299;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="250" y="280" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c2" value="A pre-render quality-lint script (under 200 lines) flags padding, tiny fonts, bad aspect ratios" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#0b8299;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="580" y="280" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c3" value="Private course-production code documented as ahead of the public package in three specific ways" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#0b8299;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="910" y="280" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c4" value="One markdown module in, one branded deck and script out, twenty modules the same way as one" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#0b8299;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="280" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r3l" value="SYMPHYSIS
+(research surveys)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="430" width="230" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c1" value="Agent Card (JSON): identity, permissions and guardrails, enforced in code" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="250" y="430" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c2" value="Diagnostics log: one real solver bug found and fixed against the reference implementation" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="580" y="430" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c3" value="Every agent restates its own configuration, checked field-by-field before the survey runs" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="910" y="430" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c4" value="Instrument layer (BWM, AHP, hierarchical-BWM) via one shared protocol" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="430" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r4l" value="CREATORFLOW
+(content ops, in development)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="580" width="230" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c1" value="Microservices split justified by Chapter 20's own scaling and ownership criteria" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="250" y="580" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c2" value="RAG brand-voice memory (Pinecone) holding a creator's voice across platforms" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="580" y="580" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c3" value="Roadmap status stated honestly: architecture complete, services still unbuilt" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="910" y="580" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r4c4" value="Planned: script-generation agent &#8594; media-generation agent &#8594; publisher service" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="580" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r5l" value="DRAWIO-SKILL
+(diagrams, third-party tool)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="730" width="230" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r5c1" value="SKILL.md conventions plus a real 10,000-shape official vendor icon library" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="250" y="730" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r5c2" value="No memory across runs; a self-check log lives only within a single invocation" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="580" y="730" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r5c3" value="Renders a draft PNG and reads it back as the current-state check" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="910" y="730" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r5c4" value="Describe &#8594; generate XML &#8594; render &#8594; self-check &#8594; fix, up to 2 rounds" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="730" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r6l" value="SAGE-BLOGS
+(second brain, blogging)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="880" width="230" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r6c1" value="CLAUDE.md plus author-profile.md: voice, positioning, the no-em-dash rule" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="250" y="880" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r6c2" value="Git history: every draft is a commit, every publish identifiable in it" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="580" y="880" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r6c3" value="The repo structure itself: which post lives where, draft or shipped" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="910" y="880" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r6c4" value="One canonical article &#8594; platform derivatives: YouTube script, X thread, LinkedIn, Medium" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="880" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r7l" value="THIS MANUSCRIPT
+(writing a book with an agent)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d0cee2;strokeColor=#56517e;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="1030" width="230" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r7c1" value="This repo's own CLAUDE.md: no em dash ever, currency codes, a two-tier citation policy" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#56517e;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="250" y="1030" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r7c2" value=".claude/SESSIONS.md: a dated entry before every risky operation, what changed, what's left" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#56517e;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="580" y="1030" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r7c3" value="The master outline document, the living specification every chapter is drafted against" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#56517e;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="910" y="1030" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r7c4" value="Independent fact-check agents re-verify every attributed stat and quote against primary sources" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#56517e;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="1030" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r8l" value="VERITAS
+(academic literature reviews)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5deb3;strokeColor=#b8860b;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="1180" width="230" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r8c1" value="A literature-review skill: real discovery tools first, never a citation drafted from memory" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b8860b;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="250" y="1180" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r8c2" value="literature-catalogue-academic.csv: one row per source, relevance, quality score, tags" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b8860b;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="580" y="1180" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r8c3" value="Baseline-and-delta workflow: catalogue only what's new since the last recorded date" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b8860b;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="910" y="1180" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r8c4" value="Could-not-retrieve papers logged and handed back, never fabricated as a plausible substitute" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b8860b;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="1180" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r9l" value="LEGAL WORK
+(built fresh, needs domain review)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="1330" width="230" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r9c1" value="Rule file encodes jurisdiction, required clauses, and risk flags" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="250" y="1330" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r9c2" value="Not yet built; flagged here rather than assumed to exist" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="580" y="1330" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r9c3" value="A drafted document, currently under review" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="910" y="1330" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="r9c4" value="A review skill checks the draft against the rule file before human sign-off" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="1330" width="330" height="150" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

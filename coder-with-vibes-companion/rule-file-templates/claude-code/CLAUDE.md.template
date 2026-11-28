@@ -1,0 +1,37 @@
+# CLAUDE.md Template
+
+Copy this into your own project's root as `CLAUDE.md` and fill in every bracketed section. This follows the four-part harness taught in *Coder With Vibes* Chapter 12: an identity file (this document), a memory of decisions made (`MEMORY.md`), a record of current state (`CONTEXT.md`), and a repeatable procedure for recurring tasks. This repository's own root `CLAUDE.md` is a worked, project-specific example of the same pattern; this template is the generic starting point Appendix A's "Rule file starter" prompt is meant to fill in.
+
+---
+
+# [Project Name]
+
+[One-paragraph description: what this project is, who it's for, and the tech stack.]
+
+## Directory structure
+
+Follow the universal pattern from Chapter 11 unless there's a specific reason not to:
+
+```
+src/       # application code
+tests/     # test suite, mirroring src/'s structure
+docs/      # architecture decision records, diagrams
+config/    # environment and deployment configuration
+```
+
+[Note any project-specific deviation from this pattern and why.]
+
+## Coding conventions
+
+[Language/framework-specific conventions: naming, formatting, testing requirements, error-handling style. Be concrete: "use explicit error returns, never silent catches" beats "write clean code."]
+
+## Hard constraints
+
+- Never commit secrets, API keys, or credentials to this repository. See `checklists/before-secret-is-created.md`.
+- Never bypass the pull-request review process described in [link to your GitOps/branch-protection policy].
+- [Add any other non-negotiable rule specific to this project.]
+
+## Memory and context
+
+- `MEMORY.md`: the running log of real architectural decisions and why they were made. Update it when a decision is made, not retroactively.
+- `CONTEXT.md`: current state, what's being worked on right now, and what's next. Keep it under ten lines; it should be readable in under a minute (Chapter 25's own standard).

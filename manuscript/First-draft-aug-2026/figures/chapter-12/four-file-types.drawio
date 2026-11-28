@@ -1,0 +1,55 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Four File Types" id="fft1">
+    <mxGraphModel dx="1200" dy="800" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="470" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="session" value="SESSION START" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="570" y="60" width="260" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="rule" value="RULE FILE&#10;(CLAUDE.md / AGENTS.md)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=18;fontStyle=1;verticalAlign=top;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="40" y="190" width="300" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="rule-desc" value="Standing identity and instructions. Read automatically every session: what the project is, how it's structured, what conventions and hard rules apply." style="text;html=1;fontSize=16;align=center;verticalAlign=top;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="55" y="255" width="270" height="150" as="geometry" />
+        </mxCell>
+
+        <mxCell id="context" value="CONTEXT.md / INDEX.md" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=18;fontStyle=1;verticalAlign=top;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="380" y="190" width="300" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="context-desc" value="Narrow and short on purpose: what's true right now, the current task and state. Rewritten each time state changes, never appended to." style="text;html=1;fontSize=16;align=center;verticalAlign=top;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="395" y="255" width="270" height="150" as="geometry" />
+        </mxCell>
+
+        <mxCell id="memory" value="MEMORY.md" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;fontStyle=1;verticalAlign=top;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="720" y="190" width="300" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="memory-desc" value="What persists across sessions: decisions made and why, lessons learned the hard way. An episodic log that only grows, appended to, never cleared." style="text;html=1;fontSize=16;align=center;verticalAlign=top;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="735" y="255" width="270" height="150" as="geometry" />
+        </mxCell>
+
+        <mxCell id="workflow" value="WORKFLOW vs. SKILL" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=18;fontStyle=1;verticalAlign=top;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="190" width="300" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="workflow-desc" value="A workflow: a multi-step, repeatable procedure run start to finish. A skill: a single, packaged, reusable capability. Invoked on demand, not read every session." style="text;html=1;fontSize=16;align=center;verticalAlign=top;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="1075" y="255" width="270" height="150" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e1" style="html=1;strokeWidth=1.5;endArrow=block;" edge="1" parent="1" source="session" target="rule">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" style="html=1;strokeWidth=1.5;endArrow=block;" edge="1" parent="1" source="session" target="context">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" style="html=1;strokeWidth=1.5;endArrow=block;" edge="1" parent="1" source="session" target="memory">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" style="html=1;strokeWidth=1.5;endArrow=block;" edge="1" parent="1" source="session" target="workflow">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

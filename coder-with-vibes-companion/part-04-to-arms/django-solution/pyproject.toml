@@ -1,0 +1,8 @@
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+# Classic pycodestyle/pyflakes checks only, matching react-flask-solution's
+# scoped config, for the same reason: keep lint from fighting the book's own
+# printed code style rather than tightening it beyond what the chapter shows.
+select = ["E", "F"]

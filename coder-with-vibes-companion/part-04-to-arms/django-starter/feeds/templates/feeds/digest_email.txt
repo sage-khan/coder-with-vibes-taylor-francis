@@ -1,0 +1,13 @@
+Your research digest
+=====================
+
+New items since {{ since }}:
+
+{% for item in items %}
+- {{ item.title }}
+  {{ item.link }}
+  {% if item.summary %}{{ item.summary|truncatewords:40 }}{% endif %}
+
+{% endfor %}
+--
+Sent automatically by the research-digest tool. No action needed.

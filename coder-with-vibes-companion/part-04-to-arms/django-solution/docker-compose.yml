@@ -1,0 +1,84 @@
+# Five services: Postgres, holding the JSONB column Chapter 22's data-layer
+# decision actually turns on, the web app, the Celery worker that runs poll_feed and
+# send_daily_digest, Celery beat that schedules them (see
+# CELERY_BEAT_SCHEDULE in digest_project/settings.py), and Redis as the
+# broker all three talk through. This is what "background tasks, not
+# inline with a web request" looks like as real infrastructure, not just
+# a decorator.
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      - POSTGRES_DB=digest
+      - POSTGRES_USER=digest
+      - POSTGRES_PASSWORD=digest
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U digest -d digest"]
+      interval: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+
+  web:
+    build: .
+    command: python manage.py runserver 0.0.0.0:8000
+    volumes:
+      - .:/app
+    ports:
+      - "8000:8000"
+    environment:
+      - CELERY_BROKER_URL=redis://redis:6379/0
+      - CELERY_RESULT_BACKEND=redis://redis:6379/0
+      - POSTGRES_DB=digest
+      - POSTGRES_USER=digest
+      - POSTGRES_PASSWORD=digest
+      - POSTGRES_HOST=db
+    depends_on:
+      redis:
+        condition: service_started
+      db:
+        condition: service_healthy
+
+  worker:
+    build: .
+    command: celery -A digest_project worker --loglevel=info
+    volumes:
+      - .:/app
+    environment:
+      - CELERY_BROKER_URL=redis://redis:6379/0
+      - CELERY_RESULT_BACKEND=redis://redis:6379/0
+      - POSTGRES_DB=digest
+      - POSTGRES_USER=digest
+      - POSTGRES_PASSWORD=digest
+      - POSTGRES_HOST=db
+    depends_on:
+      redis:
+        condition: service_started
+      db:
+        condition: service_healthy
+
+  beat:
+    build: .
+    command: celery -A digest_project beat --loglevel=info
+    volumes:
+      - .:/app
+    environment:
+      - CELERY_BROKER_URL=redis://redis:6379/0
+      - CELERY_RESULT_BACKEND=redis://redis:6379/0
+      - POSTGRES_DB=digest
+      - POSTGRES_USER=digest
+      - POSTGRES_PASSWORD=digest
+      - POSTGRES_HOST=db
+    depends_on:
+      redis:
+        condition: service_started
+      db:
+        condition: service_healthy
+
+volumes:
+  pgdata:

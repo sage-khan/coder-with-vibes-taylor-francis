@@ -1,0 +1,41 @@
+name: django-app
+
+# Same shape as react-flask-app.yml, applied to Chapter 22's solution app:
+# lint and test on every PR, build and tag on merge.
+
+on:
+  pull_request:
+    paths:
+      - "part-04-to-arms/django-solution/**"
+  push:
+    branches: [main]
+    paths:
+      - "part-04-to-arms/django-solution/**"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: part-04-to-arms/django-solution
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - run: pip install ruff
+      - run: ruff check .
+      - run: python manage.py makemigrations --check --dry-run
+      - run: python manage.py test feeds -v 2
+
+  build-and-tag:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: [test]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build web image, tagged with the commit SHA
+        run: docker build -t django-digest-app:${{ github.sha }} part-04-to-arms/django-solution
+      # As in react-flask-app.yml: a real deploy/rollback step is left for the
+      # reader to add, since it depends on infrastructure this repo doesn't own.

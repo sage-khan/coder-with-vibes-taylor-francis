@@ -1,0 +1,18 @@
+{% extends "feeds/base.html" %}
+
+{% block title %}{{ feed.name }} - Research Digest{% endblock %}
+
+{% block content %}
+    <h1>{{ feed.name }}</h1>
+    <p><a href="{{ feed.url }}">{{ feed.url }}</a></p>
+
+    {% for item in items %}
+    <div class="item">
+        <div class="item-title"><a href="{{ item.link }}">{{ item.title }}</a></div>
+        <div class="item-meta">fetched {{ item.fetched_at }}</div>
+        {% if item.summary %}<div>{{ item.summary|truncatewords:40 }}</div>{% endif %}
+    </div>
+    {% empty %}
+    <p>No items fetched yet. Run the poll_feed task for this feed to populate it.</p>
+    {% endfor %}
+{% endblock %}

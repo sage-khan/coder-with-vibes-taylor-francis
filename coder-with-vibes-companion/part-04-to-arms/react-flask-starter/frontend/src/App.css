@@ -1,0 +1,75 @@
+/* Baseline styling only. The chapter names three accessibility
+   requirements this file doesn't meet yet, see the TODOs below and in
+   ClientRow.jsx and App.jsx. This is the starting point for the DRILL's
+   Stretch goal, not the finished version. */
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+h1 {
+  margin-bottom: 0.25rem;
+}
+
+.subtitle {
+  opacity: 0.75;
+  margin-top: 0;
+}
+
+.error-message {
+  color: #b3261e;
+  font-weight: 600;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 0.75rem 0.5rem;
+  border-bottom: 1px solid #d0d0d0;
+}
+
+/* Color-only overdue flag. This is exactly the accessibility problem the
+   chapter calls out: red-on-white alone fails colorblind users. Once
+   ClientRow.jsx adds a text label and icon alongside this color, leave
+   this rule in place too, color plus label, not label instead of color. */
+tr.row-overdue {
+  background: #fdecea;
+}
+
+button {
+  background: #1a1a1a;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  padding: 0.5rem 0.9rem;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+/* TODO (DRILL, Stretch): there's no visible focus state defined here.
+   Tab through the page right now with a mouse unplugged. Add a rule
+   (:focus-visible is the right selector, it shows the ring for keyboard
+   navigation without showing it on every mouse click) so every
+   interactive element, right now that's just the "Log Contact" buttons,
+   has a focus indicator you can actually see. */
+
+/* TODO (DRILL, Stretch): this table doesn't collapse on a narrow screen
+   yet, it just gets cut off and forces horizontal scrolling. Add a
+   @media (max-width: ...) rule that stacks each row into something
+   readable on a phone-width viewport instead. */

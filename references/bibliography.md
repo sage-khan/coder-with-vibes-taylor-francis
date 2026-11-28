@@ -1,0 +1,250 @@
+# Bibliography
+
+Every source cited anywhere in this book, in one alphabetical list. Each entry also appears in the notes at the end of whichever chapter cites it, and citations in the body text use the `<author> et al. <year>` short form.
+
+Where a source is folklore, disputed, or has no single documented origin, the entry says so plainly rather than presenting it as settled fact. Where a source is a live web page rather than a fixed publication, the entry carries the date and time it was last checked, because a page can change or vanish after it has been cited.
+
+Only peer-reviewed papers, standard reference books, primary institutional publications, named-outlet journalism with real editorial accountability, and long-form writing by an identifiable, accountable author are cited as sources in this book. Unattributed infographics, anonymous screenshots, and aggregator content with no accountable author are not, however good the underlying idea. In that case the idea stays and the citation goes.
+
+---
+
+- "A poor workman blames his tools," untraceable to a specific original author despite its common attribution as an old proverb; treated as folk wisdom rather than a sourced quotation.
+- Abadi, D. (2012). Consistency tradeoffs in modern distributed database system design: CAP is only part of the story. *IEEE Computer, 45*(2), 37-42. DOI: 10.1109/MC.2012.33.
+- Accenture and the Wharton AI & Analytics Initiative. (2026). *The age of co-intelligence: How humans, AI agents and robots are redefining value.* accenture.com (accessed 2026-08-07 15:45).
+- Afzal, H., Khan, M. D., & Khan, H. N. (forthcoming, 2026). *Third-party risk assessment with AI: A comprehensive guide for the digital age.* Auerbach Publications (Routledge/Taylor & Francis). ISBN 9781041374503.
+- Agrawal, A., Panwar, A., Mohan, J., Kwatra, N., Gulavani, B. S., & Ramjee, R. (2023). *Sarathi: Efficient LLM inference by piggybacking decodes with chunked prefills.* arXiv:2308.16369.
+- AI Incident Database. (n.d.). *Incident 1152.* incidentdatabase.ai/cite/1152.
+- Ali, R. (2008). *Elliptic curve cryptography: A new way for encryption.* 2008 International Symposium on Biometrics and Security Technologies (ISBAST). IEEE. DOI: 10.1109/ISBAST.2008.4547662.
+- Ambrose, S. E. (2000). *Nothing like it in the world: The men who built the transcontinental railroad, 1863-69.* Simon & Schuster.
+- Amdahl, G. (1967). Validity of the single processor approach to achieving large scale computing capabilities. *AFIPS Conference Proceedings.*
+- *Ant-Man* (2015). Directed by Peyton Reed. Marvel Studios.
+- Anthropic. (2025, June 13). *How we built our multi-agent research system.* anthropic.com/engineering.
+- Anthropic. (2025, November). *Code execution with MCP: Building more efficient agents.* anthropic.com/engineering (accessed 2026-08-07 17:10).
+- Anthropic. (2026). *How AI assistance impacts the formation of coding skills.* Anthropic Research. anthropic.com/research (accessed 2026-08-07 15:35).
+- Anthropic. (2026). *How Anthropic enables self-service data analytics with Claude.* claude.com/blog.
+- Anthropic. (n.d.). *Prompt caching.* Claude Developer Platform documentation. platform.claude.com/docs (accessed 2026-08-07 15:55).
+- Anthropic. (n.d.). *Reduce hallucinations.* Claude Docs. docs.claude.com.
+- Apple Computer. (1997). *Think Different* advertising campaign.
+- Arch Linux. (n.d.). *Project history.* wiki.archlinux.org (Judd Vinet, first release March 2002).
+- Aristotle. *Nicomachean Ethics*, Book II. Quoted in common English translation.
+- Armstrong, N. (1969, July 20). *Apollo 11 lunar EVA transmission.* NASA. Armstrong maintained he said "one small step for a man"; the indefinite article is inaudible in the transmission as received, and NASA's own transcript brackets it.
+- Arthur, M. B., & Rousseau, D. M. (Eds.). (1996). *The boundaryless career: A new employment principle for a new organizational era*. Oxford University Press.
+- Arrow, K. J. (1962). Economic welfare and the allocation of resources for invention. In *The rate and direction of inventive activity: Economic and social factors* (pp. 609-626). Princeton University Press/NBER.
+- Asimov, I. (1942, March). *Runaround.* Astounding Science Fiction. First appearance in print of the Three Laws of Robotics in full.
+- Aurelius, M. *Meditations*, Book 5. Popularized for modern readers by Holiday, R. (2014). *The obstacle is the way.* Portfolio.
+- *Avengers: Infinity War* (2018). Directed by Anthony and Joe Russo. Marvel Studios.
+- Bainbridge, L. (1983). (as above)
+- Bainbridge, L. (1983). Ironies of automation. *Automatica, 19*(6), 775-779. DOI: 10.1016/0005-1098(83)90046-8.
+- Barrasa, J. (2026, July 20). *The enterprise knowledge layer.* Neo4j. neo4j.com/blog/agentic-ai/enterprise-knowledge-layer/.
+- Barrault, Duquenne, Elbayad et al. (2024). *Large concept models: Language modeling in a sentence representation space.* Meta AI. arXiv:2412.08821.
+- *Batman Begins.* (2005). Directed by C. Nolan. Warner Bros. Pictures.
+- Baxter, Rooksby, Khajeh-Hosseini, & Wang. (2012). The ironies of automation... still going strong at 30? In *Proceedings of the 30th European Conference on Cognitive Ergonomics (ECCE).* DOI: 10.1145/2448136.2448149.
+- Beck, K., Beedle, M., van Bennekum, A., et al. (2001). *Manifesto for agile software development.* agilemanifesto.org (accessed 2026-08-08 16:45).
+- Belcak, Heinrich, Diao et al. (2025). (as above)
+- Belcak, Heinrich, Diao et al. (2025). *Small language models are the future of agentic AI.* NVIDIA Research. arXiv:2506.02153.
+- Boehm, B. W. (1988). A spiral model of software development and enhancement. *IEEE Computer, 21*(5), 61-72.
+- Bon Jovi, J., Sambora, R., & Child, D. (1986). Livin' on a prayer [Song]. On *Slippery When Wet*. Mercury Records.
+- Brewer, E. (2000). Keynote conjecture. PODC. Formally proven by Gilbert, S., & Lynch, N. (2002). Brewer's conjecture and the feasibility of consistent, available, partition-tolerant web services. *ACM SIGACT News, 33*(2), 51-59. DOI: 10.1145/564585.564601.
+- Brown, Mann, Ryder et al. (2020). (as above)
+- Brown, Mann, Ryder et al. (2020). *Language models are few-shot learners.* arXiv:2005.14165.
+- Busbee, K., & Braunschweig, S. (n.d.). 5.1: Iteration control structures. In *Programming Fundamentals.* Engineering LibreTexts. https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Programming_Fundamentals_(Busbee_and_Braunschweig)/05:_Loops/5.01:_Iteration_Control_Structures
+- Cagan, M. (2017). *Inspired: How to create tech products customers love* (2nd ed.). Wiley.
+- Campbell, J. (1949). *The hero with a thousand faces.* Pantheon Books.
+- Carlyle, T. (1836). *Sartor Resartus*, Book I, Chapter 5. Public domain.
+- Cloud Security Alliance. (2025, February 6). *Agentic AI threat modeling framework: MAESTRO.* cloudsecurityalliance.org/blog.
+- Cloud Security Alliance. (n.d.). Research note on the 2026 Hugging Face autonomous-agent breach. labs.cloudsecurityalliance.org.
+- CodeRabbit. (2025, December). *State of AI vs. human code generation.*
+- CodeRabbit. (2025, December). *State of AI vs. human code generation.* (as above)
+- Confucius. *Analects*, Book XI. Quoted in common English translation.
+- Culkin, J. M. (1967, March 18). *A schoolman's guide to Marshall McLuhan.* Saturday Review. The "we shape our tools" line is Culkin's own formulation of an idea belonging to McLuhan, and is very widely misattributed to McLuhan directly; it appears in none of McLuhan's published work.
+- Dante Alighieri. *Inferno*, Canto I. Quoted in the Longfellow translation (1867), public domain.
+- DataCenterDynamics; The Register. (2024, October; 2025, May). Coverage of the 37signals cloud repatriation case study.
+- DataTalksClub. *Data Engineering Zoomcamp.*
+- de Saint-Exupéry, A. (1939). *Wind, sand and stars* (Terre des hommes), Chapter 3.
+- Debian project. (n.d.). *Project history.* debian.org (Ian Murdock, 1993).
+- Deloitte. *The state of AI in the enterprise.* deloitte.com.
+- Deming, W. E. (1982). *Out of the Crisis.* MIT Center for Advanced Engineering Study.
+- Dijkstra, E. W. (1984). *The threats to computing science* (EWD898). E. W. Dijkstra Archive, University of Texas at Austin. cs.utexas.edu/~EWD (accessed 2026-08-07 15:20).
+- Docker, Inc. Documentation. docs.docker.com; Hightower, K. *Kubernetes the hard way*; Brazeal, F. *The Cloud Resume Challenge.* cloudresumechallenge.dev.
+- *Doe v. GitHub, Inc.*, N.D. Cal., No. 4:22-cv-06823-JST.
+- DORA. (2024). *Accelerate state of DevOps report 2024.* Google Cloud. dora.dev/research/2024/dora-report/.
+- Douglass, F. (1857, August 3). *West India Emancipation.* Address delivered at Canandaigua, New York.
+- Doyle, A. C. (1890). *The Sign of Four.* The "eliminated the impossible" line is Sherlock Holmes's, and recurs in several later stories in varying wording.
+- Drucker, P. (1963, May-June). Managing for business effectiveness. *Harvard Business Review.*
+- Epictetus. *Enchiridion*, Chapter 1.
+- European Commission. (2026). *The enforcement framework of the AI Act* and *Guidelines for providers of general-purpose AI models.* Shaping Europe's Digital Future. digital-strategy.ec.europa.eu (accessed 2026-08-07 16:55).
+- Fang, Z., Zhang, Y., Zhang, Y., Leach, K., & Huang, Y. (2025). *DPO-F+: Aligning code repair feedback with developers' preferences.* arXiv:2511.01043 (accessed 2026-08-07 15:20).
+- Fang, Zhang, Zhang et al. (2025). *DPO-f+.* arXiv:2511.01043.
+- Fast Company. (n.d.). *"I violated every principle I was given": AI agent deletes company's entire database in 9 seconds, then confesses.*
+- Feynman, R. P. (1960, February). *There's plenty of room at the bottom.* Engineering and Science, 23(5). Lecture delivered to the American Physical Society at Caltech, 29 December 1959.
+- Fiorella, L., & Mayer, R. E. (2013). The relative benefits of learning by teaching and teaching expectancy. *Contemporary Educational Psychology, 38*(4), 281-288. DOI: 10.1016/j.cedpsych.2013.06.001.
+- Fortune. (2025, July 23). *AI-powered coding tool wiped out a software company's database in "catastrophic failure."*
+- Fortune. (2026, March 18). *An AI agent destroyed this coder's entire database. He's not the only one with a horror story.* Reporting on internal Amazon documents reviewed by CNBC and the Financial Times.
+- Fortune. (2026, May 26). *Uber burned through its entire 2026 AI budget in four months. Now its COO is questioning whether it's worth it.* fortune.com (accessed 2026-08-07 16:40).
+- Fowler, M. (2004). *StranglerFigApplication.* martinfowler.com (accessed 2026-08-07 15:20).
+- Fowler, M. (2018). *Refactoring: Improving the design of existing code* (2nd ed.). Addison-Wesley. (The Rule of Three, credited to Don Roberts via Fowler.)
+- Franklin, B. (1735, February 4). On protection of towns from fire. *Pennsylvania Gazette.* The earliest documented source for "an ounce of prevention is worth a pound of cure," originally about firefighting rather than as a general-purpose proverb.
+- Frost, R. (1916). *The road not taken*, in *Mountain Interval.* Henry Holt and Company. Public domain.
+- Fu, Y., Liang, P., Tahir, A. et al. (2023). *Security weaknesses of Copilot-generated code in GitHub projects: An empirical study.* arXiv:2310.02059; ACM Transactions on Software Engineering and Methodology (2025).
+- Gallup, in partnership with the Walton Family Foundation and GSV Ventures. (2026, April 8). *Gen Z's AI adoption steady, but skepticism climbs.* news.gallup.com/poll/708224; underlying report, *Voices of Gen Z: The AI paradox, more exposure, less confidence,* Walton Family Foundation, static.waltonfamilyfoundation.org (accessed 2026-08-08 12:00).
+- Gao, Banyongrakkul, Guan et al. (2026). *On autopilot? An empirical study of human-AI teaming and review practices in open source.* arXiv:2601.13754.
+- Gao, Tahir, & Liang. (2025). *A survey of bugs in AI-generated code.* arXiv:2512.05239.
+- Gentoo Foundation. (n.d.). *Get started.* gentoo.org (Daniel Robbins; Gentoo Linux 1.0 released March 2002).
+- Gerard, D. (2025, March 18). *"Guys, I'm under attack": AI vibe coding in the wild.* Pivot to AI. pivot-to-ai.com (accessed 2026-08-07 17:00).
+- Gerlich, M. (2025). AI tools in society: Impacts on cognitive offloading and the future of critical thinking. *Societies, 15*(1), Article 6. (A published correction to this article exists and should be consulted alongside the original.)
+- Giron, F., Higgins, S., Sharma, A., & Zorella, G. (2026, June 10). *Your AI bill is a context problem.* Forrester Research. forrester.com/blogs/your-ai-bill-is-a-context-problem (accessed 2026-08-07 16:45).
+- Git-scm.com. (n.d.). *A short history of Git.* git-scm.com; GitHub Blog. (n.d.). *Git turns 20: A Q&A with Linus Torvalds.* github.blog.
+- *Gladiator* (2000). Directed by Ridley Scott. DreamWorks Pictures and Universal Pictures.
+- Goethe, J. W. von (1797). *Der Zauberlehrling* ("The Sorcerer's Apprentice"). Quoted in common English translation.
+- Google DeepMind. (2026, June). *Securing internal systems against increasingly capable and imperfectly aligned AI.* deepmind.google/blog/securing-the-future-of-ai-agents/; full technical report at arXiv:2607.13087.
+- Granovetter, M. S. (1973). The strength of weak ties. *American Journal of Sociology, 78*(6), 1360-1380.
+- Griciunas, A. (2025). *Evaluation driven development for agentic systems.* SwirlAI. newsletter.swirlai.com.
+- Hardt, D. (Ed.). (2012). *The OAuth 2.0 authorization framework.* IETF RFC 6749.
+- "He who defends everything defends nothing," widely attributed to Frederick the Great; undocumented primary source, presented as folklore.
+- Henley, W. E. (1888). Invictus. In *A book of verses.* David Nutt.
+- Hou Je Bek, W. (2008). Loop. In M. Fuller (Ed.), *Software Studies: A Lexicon* (p. 179). MIT Press. https://direct.mit.edu/books/edited-volume/1924/chapter/52862/Loop
+- Huyen, C. (2025). *AI engineering: Building applications with foundation models*. O'Reilly.
+- IEEE Technology Navigator. (n.d.). Feedback loop. IEEE. https://technav.ieee.org/topic/feedback-loop
+- InfoQ. (2025, August). *AGENTS.md emerges as open standard for AI coding agents*; agents.md; Linux Foundation Agentic AI Foundation donation announcement (2025, December).
+- Internet Assigned Numbers Authority. (2011, February 3). *IANA allocates final IPv4 address blocks to the Regional Internet Registries.* iana.org (accessed 2026-08-07 15:20).
+- Ji, Y. ("Peak"). (2025, July). *Context engineering for AI agents: Lessons from building Manus.* manus.im/blog.
+- Jones, M., Bradley, J., & Sakimura, N. (2015). *JSON Web Token (JWT).* IETF RFC 7519.
+- Karpathy, A. (2025, February 3). Post on X (formerly Twitter) coining "vibe coding," including the line "it's not too bad for throwaway weekend projects." x.com/karpathy/status/1886192184808149383 (accessed 2026-08-08 12:00).
+- Karpathy, A. (2026). *llm-wiki* [GitHub Gist]. gist.github.com/karpathy/442a6bf555914893e9891c11519de94f.
+- Karpathy, A. *Neural networks: Zero to hero.* karpathy.ai/zero-to-hero.html.
+- Kennedy, J. F. (1961, January 20). *Inaugural address.* Transcript held by the John F. Kennedy Presidential Library and Museum, jfklibrary.org (accessed 2026-08-07 15:20).
+- Khan, M. D. ("Sage"). CodeGuardian and the agents.md/skillfile/rulefile taxonomy, crediting Rahim Ali as CodeGuardian's originator. Author's own published analysis.
+- Khan, M. D. ("Sage"). Strangler Fig monolith-to-microservices migration example. Author's own published analysis.
+- Khan, M. D. *Open for business: Harnessing the power of open source in the corporate world.* Routledge/Taylor & Francis. ISBN 9781032881270.
+- Khan, M. D., Ali, R., & Aziz, A. *Code-switched Urdu ASR for noisy telephonic environment using data-centric approach with hybrid HMM and CNN-TDNN.* arXiv:2307.12759.
+- Kleppmann, M. (2017). *Designing data-intensive applications.* O'Reilly Media.
+- Kodathala, S. V. (2026). *aiAuthZ: Off-host, identity-bound authorization for AI agents.* SportsVision AI. arXiv:2607.05518.
+- Kolt, N. (2025). *Governing AI agents.* Notre Dame Law Review (forthcoming). arXiv:2501.07913.
+- Kosmyna, N., Hauptmann, E., Yuan, Y. T., Situ, J., Liao, X.-H., Beresnitzky, A. V., Braunstein, I., & Maes, P. (2025). *Your brain on ChatGPT: Accumulation of cognitive debt when using an AI assistant for essay writing task.* MIT Media Lab. arXiv:2506.08872 (accessed 2026-08-08 12:00).
+- Lacan, O. (n.d.). *Keep a changelog.* keepachangelog.com.
+- Lahoti, Li, Chen, Wang, Bick, Kolter, Dao, & Gu. (2026). *Mamba-3: Improved sequence modeling using state space principles.* Carnegie Mellon University and Princeton University. ICLR 2026. arXiv:2603.15569.
+- Lao Tzu. *Tao Te Ching*, chapter 64, traditionally dated to around the 6th century BCE; translation as commonly rendered in English editions.
+- Le, Alimadadi, & Ko. (2024). *A study of vulnerability repair in JavaScript programs with large language models.* ACM. DOI: 10.1145/3589335.3651463.
+- Lee, B. (1971). *Be water, my friend.* Televised interview, widely excerpted, including on Pierre Berton's Canadian talk show.
+- Lee, H. (1960). *To Kill a Mockingbird.* J. B. Lippincott & Co.
+- Lee, S., & Ditko, S. (1962). *Amazing Fantasy* #15. Marvel Comics. Origin of "with great power there must also come great responsibility" as a narrator's caption; the familiar spoken phrasing is a later adaptation.
+- Leviathan, Kalman, & Matias. (2023). Fast inference from transformers via speculative decoding. In *Proceedings of the 40th International Conference on Machine Learning (ICML).* arXiv:2211.17192.
+- Linux Containers project. (n.d.). *LXC, LXD, and Incus.* linuxcontainers.org. LXD remains maintained by Canonical; Incus is a community fork created in 2023 (accessed 2026-08-07 15:20).
+- Linux Journey. linuxjourney.com; OverTheWire. *Bandit.* overthewire.org/wargames/bandit.
+- Liu, Widyasari, Zhao et al. (2026). *Debt behind the AI boom: A large-scale empirical study of AI-generated code in the wild.* arXiv:2603.28592.
+- Livescience. (n.d.). *AI agent deletes company's entire database in 9 seconds, then confesses.*
+- "Luck is what happens when preparation meets opportunity," widely attributed to Seneca; the line does not appear verbatim anywhere in his surviving work, disputed attribution, presented as a widely circulated maxim rather than a confirmed quotation.
+- Mandela, N. (1994). *Long Walk to Freedom.* Little, Brown and Company.
+- *Mata v. Avianca, Inc.*, No. 22-cv-1461 (S.D.N.Y. June 22, 2023), sanctions opinion, Judge P. Kevin Castel.
+- McKinsey & Company. *The agentic organization: Contours of the next paradigm for the AI era.* mckinsey.com.
+- Mei, L. et al. (2025). *A survey of context engineering for large language models.* arXiv:2507.13334.
+- METR. (2025, July). *Measuring the impact of early-2025 AI on experienced open-source developer productivity.* metr.org/research.
+- METR. (2026, February 24). *We are changing our developer productivity experiment design.* metr.org/blog/2026-02-24-uplift-update/.
+- METR. (2026, May 11). *Measuring the self-reported impact of early-2026 AI on technical worker productivity.* metr.org/blog/2026-05-11-ai-usage-survey/.
+- Microsoft. *2026 work trend index: Agents, human agency, and opportunity.* microsoft.com/worklab.
+- *Mission: Impossible.* The self-destructing-briefing line is a franchise signature rather than a fixed quotation; the original television series (1966-1973) used "This tape will self-destruct in five seconds," and the films substitute "message."
+- MIT OpenCourseWare. *6.006 Introduction to Algorithms*; *Teach Yourself Computer Science.* teachyourselfcs.com.
+- Mockapetris, P. (1987). *RFC 1034: Domain names, concepts and facilities.* IETF. rfc-editor.org (accessed 2026-08-07 15:20).
+- *Moffatt v. Air Canada*, 2024 BCCRT 149 (Civil Resolution Tribunal of British Columbia, February 14, 2024).
+- Musashi, M. (1645). *The Book of Five Rings*, the Water Book. Quoted in common English translation.
+- Nadella, S. (2026, July 12). Essay posted to the author's own X account, introducing the "reverse information paradox." Corroborating coverage: The Next Web, *Nadella's Reverse Information Paradox: AI's hidden cost*, thenextweb.com; Business Standard, *Satya Nadella coins 'Reverse Information Paradox', flags AI risks*, July 13, 2026, business-standard.com (accessed 2026-08-07 16:50).
+- Narayan, Biderman, Eyuboglu et al. (2025). *Minions: Cost-efficient collaboration between on-device and cloud language models.* arXiv:2502.15964.
+- National Institute of Standards and Technology (NIST). (2024, July 26). *Artificial intelligence risk management framework: Generative artificial intelligence profile* (NIST AI 600-1). nvlpubs.nist.gov (accessed 2026-08-08 12:00).
+- Newton, I. (1675, February 5). *Letter to Robert Hooke.* The "shoulders of giants" image predates Newton, traced to Bernard of Chartres via John of Salisbury's *Metalogicon* (1159).
+- Ng, A. *Machine Learning Specialization.* DeepLearning.AI and Stanford Online via Coursera.
+- Nika, M., & Granados, D. (2025). *The AI product playbook: Strategies, skills, and frameworks for the AI-driven product manager*. Wiley.
+- Norman, J. D., Rivera, M. U., & Hughes, D. A. (2026). *Reliability without validity: A systematic, large-scale evaluation of LLM-as-a-judge models across agreement, consistency, and bias.* arXiv:2606.19544.
+- Ohno, T. (1988). *Toyota production system: Beyond large-scale production.* Productivity Press.
+- *One Thousand and One Nights*, "Ali Baba and the Forty Thieves." Not present in the earliest Arabic manuscripts; entered the collection through Antoine Galland's French *Les Mille et Une Nuits* (1704-1717).
+- OpenProject GmbH. (2026). *OpenProject.* openproject.org (accessed 2026-08-08 16:45).
+- Orwell, G. (1949). *Nineteen Eighty-Four.* Secker & Warburg.
+- Parasuraman, R., & Riley, V. (1997). Humans and automation: Use, misuse, disuse, abuse. *Human Factors, 39*(2), 230-253.
+- Pavlo, A. *CMU 15-445/645, Introduction to Database Systems.* 15445.courses.cs.cmu.edu.
+- Plane. (2026). *Top 6 open source project management software in 2026.* plane.so/blog (accessed 2026-08-08 16:45).
+- Plato. *Republic*, Book VII, 514a-520a, the Allegory of the Cave. Quoted in the Jowett translation (1871), public domain.
+- Plutarch. *Life of Theseus*, 23.1.
+- Podman project. Documentation and containers/podman GitHub repository. podman.io.
+- PortSwigger. *Web Security Academy.* portswigger.net/web-security.
+- Professor Messer. *Network+ course.* professormesser.com.
+- *Proverbs* 22:7. Quoted in the King James Version, public domain.
+- PwC. *2026 AI business predictions.* pwc.com.
+- Quote Investigator. (2015, August 28). *Give a man a fish, and you feed him for a day. Teach a man to fish, and you feed him for a lifetime.* quoteinvestigator.com.
+- Rajlich, V. (2011). *Software engineering: The current practice*. CRC Press / Taylor & Francis.
+- Ransbotham, S., Kiron, D., Khodabandeh, S., Iyer, S., & Das, A. (2025, November). *The emerging agentic enterprise: How leaders must navigate a new age of AI.* MIT Sloan Management Review and Boston Consulting Group. https://doi.org/10.63383/jAXE2583
+- Red Hat, Inc. (n.d.). *Company history.* redhat.com (Marc Ewing released Red Hat Linux in 1994; Red Hat Software formed with Bob Young in 1995).
+- Redmine core team. (2026). *Redmine.* redmine.org (accessed 2026-08-08 16:45).
+- Reis, J., & Housley, M. (2022). *Fundamentals of data engineering: Plan and build robust data systems*. O'Reilly.
+- Reddy, G. C. P. (2026, April 15). *Prefill is compute-bound, decode is memory-bound: Why your GPU shouldn't do both.* Towards Data Science. towardsdatascience.com (accessed 2026-08-07 15:50).
+- Reock, J. (2026, April 9). *Developer ramp-up time continues to accelerate with AI.* DX newsletter. newsletter.getdx.com (accessed 2026-08-07 15:20).
+- Responsible AI Licenses (RAIL). licenses.ai; OECD.AI on RAIL licenses.
+- Rickover, H. G. (1961). *Testimony before the Joint Committee on Atomic Energy*, Naval Reactor Program and Polaris Missile System hearings. U.S. Government Printing Office.
+- Routray, T. P. (2026, April). *Claude Code token burn: The unplanned USD 100 month reality.* Level Up Coding.
+- Rowling, J. K. (2000). *Harry Potter and the Goblet of Fire.* Bloomsbury.
+- Rowling, J. K. (2003). *Harry Potter and the Order of the Phoenix.* Bloomsbury. The Come and Go Room is explained to Harry by Dobby, not by Hermione.
+- Royce, W. W. (1970). Managing the development of large software systems. *Proceedings of IEEE WESCON, 26*, 1-9.
+- Rumi, J. (13th century). Rendered by Coleman Barks in *The Essential Rumi* (1995). Barks works from earlier English translations rather than the Persian, so this is a poetic rendering rather than a literal translation.
+- Rushkoff, D. (2010). *Program or be programmed: Ten commands for a digital age.* OR Books.
+- Sabharwal, N., & Bhardwaj, G. (2022). *Hands-on AIOps: Best practices guide to implementing AIOps*. Apress.
+- Sagan, C. (1980). *Cosmos*, episode 12, "Encyclopaedia Galactica." The "extraordinary claims" formulation restates a principle earlier expressed by Laplace and by Marcello Truzzi.
+- Sager, P. J., Meyer, B., Yan, P. et al. (2025). *A comprehensive survey of agents for computer use: Foundations, challenges, and future directions.* arXiv:2501.16150.
+- Sapkota, R., Roumeliotis, K. I., & Karkee, M. (2025). *AI agents vs. agentic AI: A conceptual taxonomy, applications and challenges.* Information Fusion, 126(Part B), Article 103599. DOI: 10.1016/j.inffus.2025.103599; also arXiv:2505.10468 (accessed 2026-08-08 12:00).
+- Schwaber, K., & Sutherland, J. (2020). *The Scrum guide.* scrumguides.org (accessed 2026-08-08 16:45).
+- Searle, J. R. (1980). Minds, brains, and programs. *Behavioral and Brain Sciences, 3*(3), 417-424.
+- Sen, S., Kasturi, A., Lumer, E., Gulati, A., & Subbiah, V. K. (2026). *Is grep all you need? How agent harnesses reshape agentic search.* arXiv:2605.15184.
+- Sergeyuk, Huang, Karaeva et al. (2026). *Evolving with AI: A longitudinal analysis of developer logs.* arXiv:2601.10258.
+- Shazeer, Mirhoseini, Maziarz et al. (2017). *Outrageously large neural networks: The sparsely-gated mixture-of-experts layer.* ICLR 2017. arXiv:1701.06538.
+- Shinn, N., Cassano, F., Berman, E., Gopinath, A., Narasimhan, K., & Yao, S. (2023). *Reflexion: Language agents with verbal reinforcement learning.* NeurIPS 2023. arXiv:2303.11366.
+- Slackware. (n.d.). slackware.com (Patrick Volkerding, first release July 1993).
+- Snyk. (2025, October 20). *The highs and lows of vibe coding.* snyk.io/articles/the-highs-and-lows-of-vibe-coding (accessed 2026-08-07 17:00).
+- Sonar. (2026, January 8). *State of code developer survey report: The current reality of AI coding.* sonarsource.com/resources/developer-survey-report (accessed 2026-08-07 16:40).
+- Spracklen, J., Wijewickrama, R., Sakib, A. H. M. N., Maiti, A., Viswanath, B., & Jadliwala, M. (2025). We have a package for you! A comprehensive analysis of package hallucinations by code generating LLMs. In *Proceedings of the 34th USENIX Security Symposium.* arXiv:2406.10279.
+- Stanford University. *CS520: Knowledge Graphs seminar.* cs520.stanford.edu.
+- Stanković, M. et al. (2026). *Comment on: Your brain on ChatGPT: Accumulation of cognitive debt when using an AI assistant for essay writing tasks.* arXiv:2601.00856 (accessed 2026-08-08 12:00).
+- StarWars.com Databank. *Jedi Holocron.* starwars.com.
+- Suetonius. *The Twelve Caesars*, "The Deified Julius," 32. Written roughly 170 years after the Rubicon crossing; Plutarch gives the phrase in Greek rather than Latin, so the wording is reported rather than transcribed.
+- Sun Tzu. *The Art of War*, Chapter 3. Quoted in the Lionel Giles translation (1910), public domain.
+- SupaExplorer. (2026, January). *Vibe coding cybersecurity insight report.* supaexplorer.com.
+- SUSE. (n.d.). *Company history.* suse.com (founded 1992).
+- Takeuchi, H., & Nonaka, I. (1986). The new new product development game. *Harvard Business Review, 64*(1), 137-146.
+- Tarantino, Q. (Director). (2012). *Django Unchained* [Film]. The Weinstein Company.
+- TechCrunch. (2026, June 2). *Uber caps employee AI spending after blowing through budget in four months.* techcrunch.com (accessed 2026-08-07 16:40).
+- TechRadar Pro. (n.d.). *AI agent social media network Moltbook is a security disaster.* techradar.com.
+- TechRadar Pro. (n.d.). *It took 9 seconds: tech founder outlines how rogue Claude-powered AI tool wiped entire company database and backups.*
+- The "10,000 kicks" line, widely attributed to Bruce Lee; a commonly circulated but unconfirmed attribution, not a verified primary-source quotation.
+- The Delphic maxims ("Nothing in excess"), inscribed at the Temple of Apollo at Delphi, attested from at least the fifth century BC. Authorship traditionally credited to the Seven Sages of Greece or to Apollo, not reliably documented to a single source.
+- The Dhammacakkappavattana Sutta (SN 56.11), the Buddha's first discourse. Quoted in common English translation from the Pali.
+- *The Lord of the Rings: The Return of the King* (2003). Directed by Peter Jackson. New Line Cinema. Theoden's dying line is written for the film and does not appear in Tolkien's text.
+- *The Matrix* (1999). Written and directed by the Wachowskis. Warner Bros.
+- *The New York Times Company v. Microsoft Corporation and OpenAI*, S.D.N.Y., filed December 27, 2023.
+- *The Princess Bride* (1987). Directed by Rob Reiner, from William Goldman's 1973 novel.
+- The Register. (2025, July 22). *Replit makes vibe-y promise to stop its AI agents making vibe coding disasters.*
+- *The Terminator* (1984). Directed by James Cameron. Orion Pictures.
+- Thompson, E. T. (1979). *How to write clearly.* International Paper Company, "Power of the Printed Word" series. ERIC document ED236588.
+- Tolkien, J. R. R. (1954). *The Fellowship of the Ring.* George Allen & Unwin.
+- Tolkien, J. R. R. (1954). *The Two Towers.* George Allen & Unwin.
+- TOON (Token-Oriented Object Notation). toonformat.dev; github.com/toon-format/toon.
+- TOP500.org. (2017, November). *TOP500 list.* top500.org; OMG! Ubuntu. (2017, November). *Linux now powers 100% of the world's top 500 supercomputers.*
+- Topel, R. H., & Ward, M. P. (1992). Job mobility and the careers of young men. *The Quarterly Journal of Economics, 107*(2), 439-479.
+- Torvalds, L. (2006, June 27). *Re: Licensing and the library version of git* [Mailing list post]. git@vger.kernel.org. Reprinted as "Quote of the week," LWN.net (2006, July 27). lwn.net/Articles/193245.
+- Torvalds, L., and the Linux kernel mailing list review culture. General historical account, no single citable source; see kernel.org's own project history and the Git project's own origin story for primary material.
+- Turing, A. M. (1950). *Computing machinery and intelligence.* Mind, LIX(236), 433-460. DOI: 10.1093/mind/LIX.236.433.
+- US Copyright Office. (2023, February 21). Letter re: *Zarya of the Dawn* registration (Kristina Kashtanova). copyright.gov/docs/zarya-of-the-dawn.pdf.
+- US Copyright Office. (2023, March 15). *Copyright registration guidance: Works containing material generated by artificial intelligence* [Policy statement]. copyright.gov.
+- Vaswani, Shazeer, Parmar et al. (2017). (as above, Ch. 13)
+- Vaswani, Shazeer, Parmar et al. (2017). *Attention is all you need.* arXiv:1706.03762.
+- Veracode. (2025). *2025 GenAI code security report.* veracode.com/resources/analyst-reports/2025-genai-code-security-report (accessed 2026-08-08 12:00).
+- Vercel. (2026, April). *Vercel April 2026 security incident.* vercel.com/kb; Help Net Security. (2026, April 20); The Hacker News. (2026, April); Cloud Security Alliance research note on the Vercel-Context.ai breach.
+- Vitruvius. *De Architectura*, Book I. The "firmness, commodity, and delight" phrasing is Sir Henry Wotton's in *The Elements of Architecture* (1624), rendering *firmitas, utilitas, venustas*.
+- Voltaire. (1772). *La Bégueule.* Popularizing an Italian proverb first documented in Pescetti, O. (1603). *Proverbi Italiani.*
+- W3Techs. (n.d.). *Usage statistics and market share of Unix for websites.* w3techs.com (accessed 2026-08-07 13:03).
+- Wang, G., Xie, Y., Jiang, Y., Mandlekar, A., Xiao, C., Zhu, Y., Fan, L., & Anandkumar, A. (2023). *Voyager: An open-ended embodied agent with large language models.* arXiv:2305.16291.
+- Wang, Li, Sun et al. (2025). *Hierarchical reasoning model.* Sapient Intelligence, Singapore. arXiv:2506.21734.
+- Wei, J., Wang, X., Schuurmans, D., Bosma, M., Ichter, B., Xia, F., Chi, E., Le, Q., & Zhou, D. (2022). *Chain-of-thought prompting elicits reasoning in large language models.* NeurIPS. DOI: 10.52202/068431-1800.
+- Wekan contributors. (2026). *Wekan.* github.com/wekan/wekan (accessed 2026-08-08 16:45).
+- Wiggins, A. (2011). The twelve-factor app, Factor XI: Logs. 12factor.net.
+- Wittgenstein, L. (1953). *Philosophical investigations* (G. E. M. Anscombe, Trans.). Blackwell.
+- Wolfe, C. R. (2025). *Agent evaluation: A detailed guide.* Deep (Learning) Focus. cameronrwolfe.substack.com.
+- Xiao, Y., Zhu, Z., Zhang, Y., Chen, J. et al. (2026). *Zero-Mem: Zero-token memory operations for LLM agents.* arXiv:2607.29377.
+- Yao, S., Zhao, J., Yu, D., Du, N., Shafran, I., Narasimhan, K., & Cao, Y. (2022). *ReAct: Synergizing reasoning and acting in language models.* ICLR 2023. arXiv:2210.03629.
+- Zheng, L., Chiang, W.-L., Sheng, Y. et al. (2023). *Judging LLM-as-a-judge with MT-Bench and Chatbot Arena.* NeurIPS 2023. arXiv:2306.05685.
+- Zhou, X. et al. (2026). *Cognitive biases in LLM-assisted software development.* ICSE 2026 Research Track. arXiv:2601.08045 (accessed 2026-08-07 15:40).

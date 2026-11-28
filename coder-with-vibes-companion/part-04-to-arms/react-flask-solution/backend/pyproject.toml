@@ -1,0 +1,9 @@
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+# Classic pycodestyle/pyflakes checks only. DTZ (timezone-aware datetime) is
+# deliberately not enabled: this file's datetime.utcnow() calls match the
+# book's own printed Chapter 21 code snippet, and diverging from it here
+# would make the solution code inconsistent with what the reader is reading.
+select = ["E", "F"]

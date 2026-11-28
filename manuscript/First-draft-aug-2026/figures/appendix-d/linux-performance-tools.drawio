@@ -1,0 +1,88 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Linux Performance Observability Tools" id="linux-perf-tools-1">
+    <mxGraphModel dx="900" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="1230" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="apps" value="Applications" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="210" y="135" width="660" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="syslib" value="System Libraries" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1f5c4;strokeColor=#82b366;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="210" y="210" width="660" height="51" as="geometry" />
+        </mxCell>
+        <mxCell id="syscall" value="System Call Interface" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="210" y="261" width="660" height="51" as="geometry" />
+        </mxCell>
+
+        <mxCell id="vfs" value="VFS / File Systems" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="210" y="324" width="210" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="sockets" value="Sockets / TCP-UDP / IP" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e6d0f2;strokeColor=#9673a6;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="435" y="324" width="210" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="sched" value="Scheduler / Virtual Memory" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="660" y="324" width="210" height="90" as="geometry" />
+        </mxCell>
+
+        <mxCell id="volmgr" value="Volume Manager / Block Device Interface" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="210" y="429" width="435" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="netdev" value="Net Device" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e6d0f2;strokeColor=#9673a6;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="660" y="429" width="210" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="drivers" value="Device Drivers" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#00bcf2;strokeColor=#006eaf;fontColor=#ffffff;fontSize=17;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="210" y="504" width="660" height="51" as="geometry" />
+        </mxCell>
+
+        <mxCell id="iobus" value="I/O Bus" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="435" y="576" width="210" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="iocontroller" value="I/O Controller" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="225" y="660" width="225" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="netcontroller" value="Network Controller" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="660" y="660" width="225" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="disk" value="Disk" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="225" y="750" width="225" height="51" as="geometry" />
+        </mxCell>
+        <mxCell id="port" value="Port" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="660" y="750" width="225" height="51" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e1" style="html=1;strokeWidth=1.5;" edge="1" parent="1" source="apps" target="syslib"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e2" style="html=1;strokeWidth=1.5;" edge="1" parent="1" source="syslib" target="syscall"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e3" style="html=1;strokeWidth=1.5;" edge="1" parent="1" source="syscall" target="vfs"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e4" style="html=1;strokeWidth=1.5;" edge="1" parent="1" source="syscall" target="sockets"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e5" style="html=1;strokeWidth=1.5;" edge="1" parent="1" source="syscall" target="sched"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e6" style="html=1;strokeWidth=1.5;" edge="1" parent="1" source="vfs" target="volmgr"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e7" style="html=1;strokeWidth=1.5;" edge="1" parent="1" source="sockets" target="netdev"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e8" style="html=1;strokeWidth=1.5;" edge="1" parent="1" source="volmgr" target="drivers"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e9" style="html=1;strokeWidth=1.5;" edge="1" parent="1" source="netdev" target="drivers"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e10" style="html=1;strokeWidth=1.5;" edge="1" parent="1" source="drivers" target="iobus"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e11" style="html=1;strokeWidth=1.5;" edge="1" parent="1" source="iobus" target="iocontroller"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e12" style="html=1;strokeWidth=1.5;" edge="1" parent="1" source="iobus" target="netcontroller"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e13" style="html=1;strokeWidth=1.5;" edge="1" parent="1" source="iocontroller" target="disk"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e14" style="html=1;strokeWidth=1.5;" edge="1" parent="1" source="netcontroller" target="port"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+        <mxCell id="tool-apps" value="ab, wrk, jmeter, openssl" style="text;html=1;align=left;fontSize=16;fontColor=#2d6a2d;fontStyle=3" vertex="1" parent="1">
+          <mxGeometry x="900" y="144" width="330" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="tool-cpu" value="sysbench, UnixBench, gcc/llvm (compile bench)" style="text;html=1;align=left;fontSize=16;fontColor=#b85450;fontStyle=3" vertex="1" parent="1">
+          <mxGeometry x="900" y="330" width="360" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="tool-mem" value="lmbench, perf bench (DRAM/memory bus)" style="text;html=1;align=left;fontSize=16;fontColor=#b85450;fontStyle=3" vertex="1" parent="1">
+          <mxGeometry x="900" y="375" width="360" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="tool-disk" value="fio, dd, hdparm" style="text;html=1;align=left;fontSize=16;fontColor=#8b6508;fontStyle=3" vertex="1" parent="1">
+          <mxGeometry x="30" y="750" width="180" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="tool-net" value="hping3, iperf, ttcp, ping, traceroute, mtr, pchar" style="text;html=1;align=right;fontSize=16;fontColor=#8b6508;fontStyle=3" vertex="1" parent="1">
+          <mxGeometry x="900" y="750" width="390" height="45" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

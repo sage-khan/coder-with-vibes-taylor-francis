@@ -1,0 +1,32 @@
+# AGENTS.md Template
+
+Copy this into your own project's root as `AGENTS.md` for any tool that follows the emerging cross-vendor convention (rather than a tool-specific filename like `CLAUDE.md` or `.cursorrules`). Same four-part harness from Chapter 12; this is the vendor-neutral version.
+
+---
+
+# [Project Name]
+
+[One-paragraph description: what this project is, who it's for, and the tech stack.]
+
+## Setup
+
+[Exact commands to get a working environment: dependency install, environment variables required, how to run the test suite.]
+
+## Directory structure
+
+`src/`, `tests/`, `docs/`, `config/` per Chapter 11's universal pattern. [Note any project-specific deviation and why.]
+
+## Conventions
+
+[Language/framework-specific conventions. Be concrete.]
+
+## Constraints
+
+- Never commit secrets, API keys, or credentials. See `checklists/before-secret-is-created.md`.
+- Never bypass this project's pull-request review process.
+- [Any other project-specific non-negotiable.]
+
+## Memory and context
+
+- `MEMORY.md`: real architectural decisions and why, updated as decisions are made.
+- `CONTEXT.md`: current state, kept short enough to read in under a minute.

@@ -1,0 +1,38 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Driver, Mechanic, Architect" id="dma1">
+    <mxGraphModel dx="1200" dy="800" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="700" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="driver" value="DRIVER (you, day to day)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=18;fontStyle=1;verticalAlign=top;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="220" y="90" width="560" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="driver-desc" value="Operates the system day to day. Knows enough about what's under the hood to notice a strange sound, a pull to one side, a smell that shouldn't be there, and to catch a problem before it strands you." style="text;html=1;fontSize=16;align=center;verticalAlign=top;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="240" y="140" width="520" height="110" as="geometry" />
+        </mxCell>
+
+        <mxCell id="mechanic" value="MECHANIC (the AI agent)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=18;fontStyle=1;verticalAlign=top;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="220" y="290" width="560" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="mechanic-desc" value="Fast, competent, usually right about the specific fix. Executes the detail work: writes the function, rebuilds the transmission. &quot;Usually right&quot; is not the same as &quot;always right.&quot;" style="text;html=1;fontSize=16;align=center;verticalAlign=top;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="240" y="340" width="520" height="110" as="geometry" />
+        </mxCell>
+
+        <mxCell id="architect" value="ARCHITECT (still you, deliberately)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;fontStyle=1;verticalAlign=top;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="220" y="490" width="560" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="architect-desc" value="Holds the whole shape of the system in mind. Decides, unsupervised by anyone, what the architecture actually is. The Matrix's Architect designs the structure; everything inside, including capable agents, executes the details." style="text;html=1;fontSize=16;align=center;verticalAlign=top;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="240" y="540" width="520" height="110" as="geometry" />
+        </mxCell>
+
+        <mxCell id="arrow1" style="html=1;strokeWidth=2;endArrow=block;" edge="1" parent="1" source="driver" target="mechanic">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow2" style="html=1;strokeWidth=2;endArrow=block;" edge="1" parent="1" source="mechanic" target="architect">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
