@@ -194,3 +194,18 @@ as a written status report.
 When the reader asks for the short form only, send the summary and the plots, and keep the details for a later
 message. In Gmail, remove the "Tab to improve, Esc to dismiss" suggestion node from the body before sending, since it once
 swallowed the first words of a paragraph.
+
+## Splitting Oversized Rule Files (Dan, 2026-12-05)
+
+Claude Code warns when the always-on instructions (every CLAUDE.md plus each rule file without `paths:` frontmatter) pass
+150k characters, and splitting one always-on file into several always-on files saves nothing. So when an always-on rule
+file grows past about 10k characters, or the repo's always-on total passes about 135k, split that file by sub-topic in
+the same pass. A short always-on core keeps the rules that must apply every turn, while procedure and reference detail
+move into path-scoped files (on 2026-12-05 agentic experiment design became a core plus planning, run and quality parts,
+and writing style a core plus an email part). Each new file gets a row in the task table of this CLAUDE.md, started if
+there is none, so it is read at the start of that kind of task even before a matching file is opened. Behaviour rules
+(no em dashes, the colon rules, citation format, authorship, save-before-read, secrets, agent cap) never leave the core,
+even when the core stays over the threshold. Back up every original under `.claude/rule-backups-<date>-<label>/` first,
+and check by script that each line of the original survives in the new files. A file mirrored in other repos is split
+the same way in every repo that holds it. Mirrored in `~/.claude/CLAUDE.md` and the CLAUDE.md of every sage-khan repo;
+change all together.
