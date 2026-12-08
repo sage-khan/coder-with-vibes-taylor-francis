@@ -149,8 +149,8 @@ Blogs, social posts, course and book text:
 - Learner-facing text says what the learner will be able to do, never what they will "delve into" or that a topic "plays
   a crucial role".
 - The repo's own voice and banned lists stay in force (in sage-blogs `humanized-social-voice.md` and the
-  `writing-style-*.md` set). Where those rules ask for rotated verbs or adjectives, rotate the sentence and the move, and
-  prefer the plain verb (found, showed, said) over cycling flagged, highlighted, underscored.
+  `writing-style-*.md` set). Since 2026-12-08 those rules ask for varied sentences and moves rather than rotated
+  synonyms; prefer the plain verb (found, showed, said) over cycling flagged, highlighted, underscored.
 
 ## Variation in Repeated Moves (Dan, 2026-12-08)
 
