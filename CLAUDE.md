@@ -209,3 +209,12 @@ even when the core stays over the threshold. Back up every original under `.clau
 and check by script that each line of the original survives in the new files. A file mirrored in other repos is split
 the same way in every repo that holds it. Mirrored in `~/.claude/CLAUDE.md` and the CLAUDE.md of every sage-khan repo;
 change all together.
+
+## On-demand rules (path-scoped, outside the always-on budget)
+
+Rules in `.claude/rules/` with `paths:` frontmatter load only when a matching file is touched. When a task of the kind
+below starts, read the file first, even before any matching file is opened.
+
+| Task | Read first |
+|---|---|
+| Writing or editing any prose, email, comment, review reply or post as Dan (AI-tell catalogue, variation, self-check) | `ai-tells-detail.md` |
