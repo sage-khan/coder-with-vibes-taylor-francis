@@ -88,6 +88,7 @@ Sentence patterns:
 - Nominalisation stacks. "the implementation of the evaluation of the mapping" becomes "we evaluated the mapping".
 - Vague association. "X is associated with leadership of the project" becomes "X led the project from 2021 to 2023".
 - Elegant variation. "the model ... the system ... the framework" for one object becomes one name kept throughout.
+  Names of things stay fixed; ordinary words still vary, none more than twice in a row (`ai-tells.md`, rule 5).
 
 Structure:
 
@@ -149,8 +150,8 @@ Blogs, social posts, course and book text:
 - Learner-facing text says what the learner will be able to do, never what they will "delve into" or that a topic "plays
   a crucial role".
 - The repo's own voice and banned lists stay in force (in sage-blogs `humanized-social-voice.md` and the
-  `writing-style-*.md` set). Since 2026-12-08 those rules ask for varied sentences and moves rather than rotated
-  synonyms; prefer the plain verb (found, showed, said) over cycling flagged, highlighted, underscored.
+  `writing-style-*.md` set). Since 2026-12-08 those rules ask for variation (no word or frame more than twice in a row)
+  and never a fixed rotation; flagged words such as highlighted or underscored stay out whatever the variety.
 
 ## Variation in Repeated Moves (Dan, 2026-12-08)
 
@@ -171,8 +172,9 @@ notes) is where repeated frames show most. Ways to raise a point, to be mixed an
 
 Limits that stop this list from becoming the next template:
 
-- No two neighbouring comments or paragraphs open the same way, and no frame is used more than about twice in one set.
-- The options above are not a rota; using them in order is the same fault again.
+- No word, frame, opening or punctuation mark comes more than twice in a row, and no two neighbouring comments or
+  paragraphs open the same way.
+- Variation is not rotation. Stepping through the options above in a fixed order is predictable, the same fault again.
 - A point is made once; two comments that say the same thing are merged.
 - Length follows the point.
 

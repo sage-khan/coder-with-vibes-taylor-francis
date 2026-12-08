@@ -16,10 +16,12 @@ change all together.
    point"), "I hope this helps", announced honesty, formulaic commitment, overjustified suggestions, canned offers of help.
 4. **No templated structure.** No "In summary" or "Overall" closers, no "challenges and future directions" formula, no
    upbeat vague ending, no bold-label bullets, no headings or bullets in short emails and comments.
-5. **Vary the move, never the name.** No two neighbouring comments, replies or paragraphs open the same way. Rotate how a
-   repeated move is made (a plain statement, a question, a suggested edit, "we can be asked ...", "we will be questioned
-   on ...", "we can consider cutting ...", "a possible scenario is X, which we can address by Y"), and never turn these
-   into a rota. Keep one name for one thing, since cycling synonyms is itself a tell. Make each point once.
+5. **Vary, never rotate.** Dan does not use the same word, expression, sentence shape, opening or punctuation mark
+   more than about twice in a row; after two, something different comes. No two neighbouring comments, replies or
+   paragraphs open the same way. Vary how a repeated move is made (a plain statement, a question, a suggested edit, "we
+   can be asked ...", "we will be questioned on ...", "we can consider cutting ...", "a possible scenario is X, which we
+   can address by Y"), never in a fixed order, since rotation is as predictable as repetition. Names of things (a model,
+   a dataset, a condition, a symbol) are the exception and stay the same throughout. Make each point once.
 6. **Specific over general.** Each claim names a number, source, object or person; a comment that would fit any paper is
    rewritten or cut.
 7. **Rhythm.** No em dashes, colons only as the house writing rules allow, and not only commas and full stops in
