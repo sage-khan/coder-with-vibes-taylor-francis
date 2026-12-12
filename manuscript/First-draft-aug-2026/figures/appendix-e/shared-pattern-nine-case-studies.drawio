@@ -67,8 +67,8 @@
         <mxCell id="r3c4" value="Instrument layer (BWM, AHP, hierarchical-BWM) via one shared protocol" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=16;" vertex="1" parent="1">
           <mxGeometry x="1240" y="430" width="330" height="150" as="geometry" />
         </mxCell>
-        <mxCell id="r4l" value="CREATORFLOW
-(content ops, in development)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+        <mxCell id="r4l" value="FAROCAST
+(content ops, formerly CreatorFlow)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=16;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="20" y="580" width="230" height="150" as="geometry" />
         </mxCell>
         <mxCell id="r4c1" value="Microservices split justified by Chapter 20's own scaling and ownership criteria" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;fontSize=16;" vertex="1" parent="1">
