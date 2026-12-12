@@ -28,7 +28,7 @@ agenticai-polyglot-dataops-security (and its worktrees aps-ontology-poisoning-re
 VKG4SCADA-Wind, inverse-GNN-attack-defence, a2a-mcp-pqc, ontology-extraction-llm-pdf, trustworthy-lnp-cryoem-xai,
 memoryless-LLM-reasoning-phases, SLM-wsp4sparql, wsp-unlearning-tofu, wind-blade-damage-classifier-shapbpt,
 fca-guided-ontology-gen-llms, symphysis-ai-research-survey-engine, subskill-subrules,
-ai-enhanced-nanoparticle-design-optimization, vkg-agentic-wind-qa, ec-council, sage-blogs, training and
+ai-enhanced-nanoparticle-design-optimization, ec-council, sage-blogs, training and
 coder-with-vibes-taylor-francis. The detail file is identical everywhere; only the genre line (rule 8) of the core
 differs. Change all together.
 
